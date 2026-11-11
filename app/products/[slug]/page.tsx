@@ -15,6 +15,9 @@ export default function ProductDetail({ params }: { params: { slug: string } }) 
   if (params.slug === "vtx10c" || params.slug === "vtx-10c" || params.slug === "vtx10C") {
     redirect("/products/vtx10c");
   }
+  if (params.slug === "safe-drv" || params.slug === "safedrv" || params.slug === "safe_drv") {
+    redirect("/products/safe-drv");
+  }
 
   // Mock data fetching
   const title = params.slug.split("-").map(word => word.charAt(0).toUpperCase() + word.slice(1)).join(" ");
@@ -56,7 +59,7 @@ export default function ProductDetail({ params }: { params: { slug: string } }) 
           {/* Right: Product Info */}
           <div className="flex flex-col justify-center">
             <div className="inline-block bg-primary/10 text-primary font-semibold px-3 py-1 rounded-full text-sm w-max mb-6">
-              {isSoftware ? "Software Platform" : "Hardware Tracker"}
+              {isSoftware ? "Software Platform" : "Intelligent Telematics Unit"}
             </div>
             
             <h1 className="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6">{title}</h1>
@@ -64,7 +67,7 @@ export default function ProductDetail({ params }: { params: { slug: string } }) 
             <p className="text-xl text-slate-600 mb-10 leading-relaxed">
               {isSoftware 
                 ? "The ultimate command center for your operations. Gain real-time insights, compliance reporting, and geofence alerts all in one intelligent dashboard."
-                : "A rugged, ultra-efficient IoT tracking device designed for extreme conditions. Experience unparalleled battery life and seamless connectivity."}
+                : "A rugged, ultra-efficient IoT solution and edge telematics unit designed for extreme conditions. Experience unparalleled battery life and seamless connectivity."}
             </p>
 
             {/* Specifications Mock */}

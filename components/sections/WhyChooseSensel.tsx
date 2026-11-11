@@ -22,7 +22,7 @@ const benefits: Benefit[] = [
   },
   {
     title: "> 99% Uptime",
-    text: "Robust GPS hardware and mature software designed for dependable, continuous asset visibility.",
+    text: "Robust telematics hardware and mature enterprise software designed for dependable, continuous fleet intelligence and asset visibility.",
     icon: ShieldCheck,
   },
   {

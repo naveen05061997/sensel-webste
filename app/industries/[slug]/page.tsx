@@ -35,7 +35,26 @@ import {
   ShieldAlert, 
   Package, 
   Truck,
-  ChevronDown
+  ChevronDown,
+  Fuel,
+  Workflow,
+  Compass,
+  Check,
+  TrendingDown,
+  BarChart3,
+  Timer,
+  Smartphone,
+  QrCode,
+  Users,
+  Wrench,
+  CalendarCheck,
+  Route,
+  MapPin,
+  AlertCircle,
+  Share2,
+  Shield,
+  Eye,
+  Bell
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
 
@@ -73,74 +92,98 @@ const industriesDatabase: Record<string, IndustryDetailData> = {
     slug: "construction",
     categoryLabel: "Heavy Industry & Infrastructure",
     title: "Construction & Infrastructure",
-    badge: "Heavy Machinery & Rentals",
-    headline: "Automated engine runtime logging, theft prevention & precision equipment rental billing.",
-    description: "Heavy construction machinery operating across remote infrastructure corridors requires continuous digital oversight. Sensel combines vibration-based engine sensing with autonomous long-life IoT trackers to eliminate rental billing disputes, curb idle fuel waste, and safeguard high-value mobile equipment from unauthorized off-hours usage.",
-    challengeTitle: "The Construction Telematics Challenge",
-    challengeText: "Construction contractors and equipment rental companies face persistent operational blindspots. Machinery runs on remote job sites without reliable grid power. Off-the-shelf GPS trackers require complex electrical wire-tapping that invalidates OEM warranties, while paper logbooks result in contentious billing disputes over true operational working hours.",
-    solutionTitle: "The Sensel Vibration-Sensing Advantage",
-    solutionText: "Sensel’s AST3Rc utilizes solid-state 3-axis vibration sensors to detect engine runtime automatically without touching vehicle electrical systems. Combined with multi-month battery autonomy and GPS L1 precision, contractors receive tamper-proof digital utilization logs, geofence departure alarms, and automated rental invoicing sheets.",
-    image: "/solution/work-hour-meter.png",
+    badge: "Fleets & Heavy Machinery",
+    headline: "Complete fleet telematics, fuel intelligence, and automated engine work-hour monitoring.",
+    description: "From earthmoving excavators and heavy cranes to concrete transit mixers and dump tippers, Sensel delivers an enterprise IoT ecosystem for infrastructure and construction. Unify wired vehicle telematics, high-accuracy digital fuel monitoring, and wire-free vibration engine sensing to eliminate fuel theft, eliminate rental billing disputes, and optimize equipment productivity.",
+    challengeTitle: "The Construction Fleet & Equipment Challenge",
+    challengeText: "Infrastructure projects operate across remote sites with distributed machinery, heavy contractors, and volatile fuel expenditure. Fleet managers struggle with unverified machine operating hours, chronic engine idling, rampant diesel siphoning from stationary and mobile tanks, and manual paperwork. Off-the-shelf trackers risk invalidating OEM warranties or failing under high-shock vibration and dust.",
+    solutionTitle: "Sensel's 3-in-1 Construction IoT Solution Suite",
+    solutionText: "Sensel integrates Wired Vehicle Telematics (VTX 10 C) for real-time fleet logistics, Digital Fuel Level Sensors with instant anti-siphoning alarms, and Wire-Free Work Hour Monitors (AST3Rc) with 3-axis vibration sensing. The unified Fleet Smart™ & Asset Smart™ cloud platform gives project managers complete command over machine health, fuel economy, and operational billing.",
+    image: "/solution/work-hour-site-efficiency.png",
     stats: [
-      { value: "35%+", label: "Idle Fuel Reduction", desc: "Pinpoint non-productive engine idling" },
-      { value: "100%", label: "Rental Dispute Resolution", desc: "Certified daily utilization audit sheets" },
-      { value: "15–25 Mo", label: "Autonomous Battery Run", desc: "Zero external wiring or maintenance" },
-      { value: "IP67", label: "Submersible Protection", desc: "Withstands mud, dust, and pressure washing" },
+      { value: "99.5%", label: "Fuel Accuracy", desc: "Digital probe anti-siphoning alerts" },
+      { value: "100%", label: "Zero-Wiring Billing", desc: "Certified engine runtime audit logs" },
+      { value: "30%+", label: "Idle & TAT Reduction", desc: "Optimized cycle times & tipper queues" },
+      { value: "IP67", label: "Dust & Submersible", desc: "Built for extreme construction environments" },
     ],
     useCases: [
       {
-        title: "Excavators & Earthmovers",
-        desc: "Measure true hydraulic engine runtime to schedule lubrication, track operator duty cycles, and prevent premature wear.",
+        title: "Excavators & Hydraulic Earthmovers",
+        desc: "Measure true hydraulic working hours vs. idle engine run, monitor fuel burn rates per operating hour, and enforce scheduled lubrication intervals.",
         icon: Activity,
       },
       {
-        title: "Equipment Rental Fleets",
-        desc: "Generate automated billing sheets based on certified engine operating hours, resolving disputes with site managers.",
-        icon: FileText,
+        title: "Bulldozers & Wheel Loaders",
+        desc: "Track site grading duty cycles, detect unauthorized out-of-boundary movement, and prevent machine over-exertion on massive earthwork projects.",
+        icon: Layers,
       },
       {
-        title: "Tower Cranes & Concrete Pumps",
-        desc: "Monitor operational cycles across high-rise infrastructure projects with instant anti-tilt and vibration threshold alerts.",
+        title: "Cranes & Mobile Boom Cranes",
+        desc: "Continuous operational hours tracking, high-frequency GPS positioning, and movement alerts for high-value hoisting equipment on urban and highway sites.",
         icon: HardHat,
       },
       {
-        title: "Diesel Generators & Compressors",
-        desc: "Protect stationary site assets with tamper light sensors, off-hours movement detection, and maintenance schedules.",
-        icon: ShieldCheck,
+        title: "Road Rollers & Soil Compactors",
+        desc: "Verify actual compaction runtime against project milestones, prevent operator idle time, and automate preventive maintenance logs.",
+        icon: Sliders,
+      },
+      {
+        title: "Concrete Transit Mixers & Pumps",
+        desc: "Monitor drum rotation, transit travel times, waiting queues at pour locations, and engine runtime to prevent batch spoilage and project bottlenecks.",
+        icon: Truck,
+      },
+      {
+        title: "Dump Trucks & Heavy Tippers",
+        desc: "Real-time route tracking, automated loading-to-dumping trip cycles, geofenced dump zone compliance, and live fuel drop detection.",
+        icon: Gauge,
+      },
+      {
+        title: "Drilling & Tunnelling Equipment",
+        desc: "Track subterranean and foundation drilling hours, buffer telemetry in deep cuts with offline flash memory, and monitor operating temperatures.",
+        icon: Pickaxe,
+      },
+      {
+        title: "Heavy Equipment Rental Fleets",
+        desc: "Generate automated, tamper-proof daily working hour sheets with zero electrical wire tapping, ensuring dispute-free client invoicing.",
+        icon: FileText,
       },
     ],
     pairedHardware: {
-      name: "AST3Rc Work Hour Monitor",
-      model: "AST3Rc",
-      tagline: "5200 mAh Rechargeable • Vibration Engine Detection • Zero Wiring",
+      name: "VTX 10 C & AST3Rc Dual Architecture",
+      model: "VTX 10 C + AST3Rc",
+      tagline: "Wired Telematics + Fuel Sensor Ports & Wire-Free Vibration Work Hour Sensing",
       image: "/solution/AST3Rc.png",
       productHref: "/products/ast3rc",
       datasheetUrl: "/solution/AST3R-ac_Product-Specs.pdf",
       specs: [
-        { label: "Internal Battery", value: "3.7V 5200 mAh Long-Life Lithium Rechargeable" },
-        { label: "Autonomous Runtime", value: "15 – 25 Months with single charge" },
-        { label: "Engine Detection", value: "Solid-state 3-Axis vibration sensor" },
-        { label: "GPS Accuracy", value: "GPS L1 < 2.5m CEP accuracy" },
-        { label: "Housing Rating", value: "Waterproof & dustproof rugged enclosure" },
-        { label: "Offline Memory", value: "Built-in flash buffers thousands of points" },
+        { label: "Vehicle Telematics", value: "VTX 10 C 6–30V DC with 10s high-frequency GPS polling" },
+        { label: "Fuel Integration", value: "High-precision digital capacitive fuel probe interface" },
+        { label: "Work Hour Sensing", value: "AST3Rc wire-free 3-axis vibration engine ON/OFF sensing" },
+        { label: "Internal Battery", value: "5200 mAh rechargeable battery (15–25 months autonomy)" },
+        { label: "Environmental Rating", value: "IP67 waterproof and dustproof heavy industrial housing" },
+        { label: "Data Security", value: "Internal non-volatile flash memory for offline site buffering" },
       ],
     },
     faqs: [
       {
-        q: "Does the AST3Rc require tapping into the machine's electrical wiring?",
-        a: "No. The AST3Rc is completely wire-free. It uses a high-sensitivity 3-axis vibration sensor to detect when the engine is actively running, preserving vehicle OEM warranties and enabling rapid 5-minute mounting.",
+        q: "How does Sensel provide both wired telematics and wire-free equipment tracking?",
+        a: "Sensel offers a modular approach: on road vehicles, transit mixers, and dump trucks, our wired VTX 10 C telematics unit provides live ignition status, route tracking, and digital fuel level sensor integration. On heavy plant machinery such as excavators, cranes, rollers, and generators, our AST3Rc provides wire-free vibration-based work hour monitoring without splicing into vehicle wiring or voiding OEM warranties.",
       },
       {
-        q: "How does the tracker perform in remote construction sites without cellular network?",
-        a: "The device features large internal non-volatile flash memory that securely buffers all GPS coordinates and engine work-hour logs during network blackouts. As soon as cellular connectivity returns, all buffered data automatically synchronizes with the Sensel cloud.",
+        q: "How does the fuel monitoring system prevent diesel theft on construction sites?",
+        a: "Sensel integrates calibrated digital fuel probes directly with the VTX 10 C unit. The system continuously measures fuel levels with millimeter accuracy. If a sudden drop in fuel occurs (whether the engine is running or parked overnight), the platform immediately triggers real-time SMS, email, and app alarms with exact location timestamps.",
       },
       {
-        q: "Can we export reports for equipment rental billing?",
-        a: "Yes. The Sensel platform generates automated daily, weekly, and monthly work-hour summary sheets with timestamps that can be exported as PDF or Excel for transparent client invoicing.",
+        q: "Can the system differentiate between active machine work and engine idling?",
+        a: "Yes. By analyzing vibration amplitude and frequency patterns on the AST3Rc (or ignition and RPM data on wired units), Sensel accurately distinguishes between active productive operation and non-productive engine idling. This gives site managers clear visibility to curb excess fuel waste.",
       },
       {
-        q: "What is the typical battery life between recharges?",
-        a: "With its 5200 mAh internal lithium battery and adaptive power management, the AST3Rc delivers between 15 to 25 months of autonomous runtime on a single 4-hour recharge.",
+        q: "How does Sensel handle equipment operating in remote tunnels or areas with poor cellular coverage?",
+        a: "All Sensel telematics units are equipped with high-capacity non-volatile flash memory. When machines operate in basements, underground tunnelling stretches, or remote valleys without cellular coverage, all GPS coordinates, fuel data, and work-hour logs are safely buffered offline. As soon as connectivity is restored, the unit automatically uploads all cached data to the cloud.",
+      },
+      {
+        q: "Can we track equipment rental hours and export automated billing sheets?",
+        a: "Yes. The Sensel platform generates automated shift-wise, daily, and monthly utilization reports detailing actual engine operating hours, start/stop timestamps, and idle durations. These tamper-proof reports can be exported as Excel or PDF to ensure fast, dispute-free billing between equipment rental providers and contractors.",
       },
     ],
   },
@@ -223,76 +266,90 @@ const industriesDatabase: Record<string, IndustryDetailData> = {
 
   "cold-chain": {
     slug: "cold-chain",
-    categoryLabel: "Pharma, Food & Cold Logistics",
-    title: "Cold Chain Logistics & Pharmaceuticals",
-    badge: "Temperature Controlled",
-    headline: "±0.5°C real-time thermal monitoring, excursion alerts & zero spoilage compliance.",
-    description: "Transporting vaccines, biologics, dairy, and perishable food requires strict temperature continuity. Sensel’s IoT telematics deliver multi-zone thermal logging, door open/close alerts, reefer compressor power alarms, and automated compliance reports to ensure zero spoilage from warehouse to retail dispensary.",
-    challengeTitle: "The Cold Chain Challenge",
-    challengeText: "A single temperature breach in transit can spoil an entire shipment of lifesaving vaccines, biologics, or premium dairy products. Logistics managers often lack real-time visibility, only discovering cargo spoilage upon delivery when it is too late. Manual temperature loggers fail to provide live proactive intervention.",
-    solutionTitle: "Real-Time Thermal Telemetry",
-    solutionText: "Sensel’s AST3Rb and multi-zone BLE/wired thermal probes provide continuous temperature tracking with ±0.5°C accuracy. Fleet managers receive instant SMS/email alarms the moment temperatures deviate, allowing drivers to fix reefer settings before goods are damaged.",
+    categoryLabel: "Last-Mile Cold Chain Monitoring",
+    title: "Last-Mile Cold Chain Logistics",
+    badge: "Real-Time Temperature & Portal Tracker",
+    headline: "Live temperature status, deviation alerts & end-to-end delivery visibility on the Sensel Portal.",
+    description: "Refrigerated last-mile delivery vehicles require unbroken temperature integrity from dispatch hubs to retail dispensaries, hospitals, and local distribution points. Sensel’s Portal Tracker with real-time temperature monitoring delivers continuous thermal tracking, live excursion alerts, exact route visibility, and trip-wise compliance logs for pharmaceuticals, vaccines, dairy, and frozen foods.",
+    challengeTitle: "The Last-Mile Cold Chain Challenge",
+    challengeText: "The final delivery leg represents the highest risk in cold chain logistics. Frequent multi-stop door openings, unpredictable urban traffic delays, cooling compressor cut-offs, and driver errors cause sudden temperature spikes. Without real-time visibility into cargo conditions on the road, dispatchers only discover spoiled consignments upon delivery—resulting in rejected shipments, safety risks, and regulatory non-compliance.",
+    solutionTitle: "Sensel Portal Tracker: Real-Time Temperature Monitoring",
+    solutionText: "Sensel’s Portal Tracker pairs compact in-vehicle telematics with calibrated digital temperature probes to continuously stream thermal readings, GPS coordinates, and movement data to the Sensel cloud portal. Dispatchers and quality managers gain live temperature dashboards, instant deviation notifications, turn-by-turn route tracking, and automated audit-ready trip reports.",
     image: "/solution/rechargeable-asset-tracker.jpg",
     stats: [
       { value: "±0.5°C", label: "Sensor Thermal Precision", desc: "Calibrated digital probe accuracy" },
-      { value: "0%", label: "Cargo Spoilage Audit", desc: "Proactive real-time excursion intervention" },
-      { value: "10+ Mo", label: "Battery Runtime", desc: "2000 mAh rechargeable internal power" },
-      { value: "100%", label: "CDSCO & FDA Ready", desc: "Automated digital trip compliance logs" },
+      { value: "Real-Time", label: "Sensel Portal Updates", desc: "Live vehicle location & temperature status" },
+      { value: "Instant", label: "Deviation Alerts", desc: "Immediate SMS & app excursion alerts" },
+      { value: "100%", label: "Trip Compliance Reports", desc: "Audit-ready cold chain verification logs" },
     ],
     useCases: [
       {
-        title: "Pharmaceuticals & Vaccines",
-        desc: "Maintain certified +2°C to +8°C or deep-freeze -20°C thresholds with automated compliance audit logs.",
+        title: "Pharmaceuticals & Vaccine Delivery",
+        desc: "Maintain strict +2°C to +8°C or deep-freeze thresholds during hospital and pharmacy last-mile drops with real-time temperature excursion notifications.",
         icon: Thermometer,
       },
       {
-        title: "Dairy, Meat & Perishables",
-        desc: "Monitor multi-compartment reefer trucks from processing plants to regional cold storage facilities.",
+        title: "Dairy & Fresh Food Distribution",
+        desc: "Continuous multi-stop thermal monitoring for refrigerated vans delivering milk, butter, and perishables across urban and regional retail networks.",
         icon: Snowflake,
       },
       {
-        title: "Cargo Door Open / Breach Alarms",
-        desc: "Instant alerts when container doors are opened outside scheduled delivery stops, preventing thermal loss.",
+        title: "Frozen Foods & Ice Cream Logistics",
+        desc: "Keep deep-frozen goods strictly below -18°C with live portal tracking, instant cooling loss alerts, and delivery route turnaround oversight.",
+        icon: Package,
+      },
+      {
+        title: "Live Deviation Alerts & Breach Notifications",
+        desc: "Automated alerts triggered the second temperature breaches preset minimum or maximum thresholds, enabling immediate driver intervention.",
         icon: ShieldAlert,
       },
       {
-        title: "Reefer Power Failure Alarms",
-        desc: "Detect when the refrigeration unit shuts off or loses diesel fuel, notifying the driver immediately.",
-        icon: Zap,
+        title: "Delivery Route & Vehicle Movement Visibility",
+        desc: "Turn-by-turn vehicle tracking, estimated arrival times (ETA), stoppage detection, and route adherence on the Sensel live portal map.",
+        icon: Truck,
+      },
+      {
+        title: "Temperature History & Trip-Wise Compliance Reports",
+        desc: "Download and export audit-ready PDF/Excel trip compliance logs detailing temperature graphs, duration within threshold, and delivery timestamps.",
+        icon: FileText,
       },
     ],
     pairedHardware: {
-      name: "AST3Rb Ultra-Slim Tracker",
+      name: "AST3Rb Portal Tracker Unit",
       model: "AST3Rb",
-      tagline: "18mm Profile • 2000 mAh Rechargeable • BLE Probe Pair • 100g",
+      tagline: "Ultra-Slim 18mm • 2000 mAh Rechargeable • Calibrated Digital Probes • BLE & Cellular",
       image: "/solution/AST3Rb.png",
       productHref: "/products/ast3rb",
       datasheetUrl: "/solution/AST3Rb.pdf",
       specs: [
-        { label: "Profile", value: "Ultra-slim 18 mm height • lightweight 100 g" },
-        { label: "Battery", value: "2000 mAh Rechargeable Lithium-Ion" },
-        { label: "Battery Life", value: "10+ Months on a single recharge (2,000+ fixes)" },
-        { label: "Thermal Precision", value: "Digital thermal probes calibrated to ±0.5°C" },
-        { label: "Mounting", value: "Magnetic mount / screw bracket for crates & reefers" },
-        { label: "Connectivity", value: "GSM Quad-band + Bluetooth 3.0 sensor pair" },
+        { label: "Form Factor", value: "Ultra-slim 18 mm profile • lightweight 100 g for quick in-vehicle deployment" },
+        { label: "Thermal Precision", value: "Digital temperature sensor calibrated to ±0.5°C (-30°C to +70°C)" },
+        { label: "Internal Battery", value: "2000 mAh Rechargeable Lithium-Ion (10+ months autonomy)" },
+        { label: "Live Reporting", value: "Continuous temperature & GPS streaming directly to Sensel Portal" },
+        { label: "Data Buffering", value: "Non-volatile memory securely logs thermal data during cellular dead zones" },
+        { label: "Alert Triggers", value: "Configurable high/low temperature excursion, door open, and low battery" },
       ],
     },
     faqs: [
       {
-        q: "How accurate are the temperature sensors?",
-        a: "Our digital temperature probes are factory calibrated to ±0.5°C accuracy across an operating range of -30°C to +70°C, meeting strict CDSCO, WHO, and FDA guidelines.",
+        q: "How does the Sensel Portal Tracker monitor temperature during last-mile deliveries?",
+        a: "The Sensel tracker connects to calibrated digital temperature sensors installed inside the refrigerated vehicle cargo hold or cold box. It continuously samples and streams temperature readings and GPS coordinates to the Sensel web portal, giving dispatchers live visibility of cargo conditions and delivery progress.",
       },
       {
-        q: "What happens if the refrigeration unit fails mid-journey?",
-        a: "The Sensel system immediately detects the temperature rise above your preset safe threshold and automatically broadcasts high-priority SMS and app notifications to both the driver and the dispatch team.",
+        q: "How do temperature deviation alerts work?",
+        a: "Users can configure minimum and maximum temperature thresholds for specific cargo types (e.g., +2°C to +8°C for vaccines). If the temperature crosses these thresholds—due to cooling unit failure, prolonged door opening, or urban transit delays—the system instantly broadcasts SMS, email, and portal alerts to the fleet manager and driver.",
       },
       {
-        q: "Can the AST3Rb be placed inside vaccine cold boxes?",
-        a: "Yes. With an ultra-slim 18mm thickness and weighing only 100 grams, the AST3Rb fits easily inside insulated shipper boxes, dry ice containers, or pallet packaging.",
+        q: "Can the system generate trip-wise temperature reports for customers and compliance audits?",
+        a: "Yes. For every completed delivery or shift, the Sensel portal automatically generates downloadable PDF and Excel reports. These reports feature timestamped temperature trend graphs, maximum/minimum temperature records, delivery stoppage details, and proof of uninterrupted cold chain compliance.",
       },
       {
-        q: "Can we generate temperature compliance graphs for regulatory audits?",
-        a: "Yes. The Sensel platform generates downloadable PDF trip temperature sheets complete with route overlays, time-stamped thermal charts, and excursion logs.",
+        q: "What types of last-mile vehicles and goods are supported?",
+        a: "Sensel's solution is designed for all last-mile refrigerated vehicles including reefers, insulated delivery vans, refrigerated three-wheelers, and portable cold containers. It supports pharmaceuticals, biologics, vaccines, dairy products, meat, fresh seafood, and frozen confectionery.",
+      },
+      {
+        q: "What happens to temperature logging if the vehicle enters a tunnel or low-network area?",
+        a: "The tracker has onboard non-volatile memory that continuously records every temperature data point and GPS fix even when cellular connectivity drops. Once the vehicle re-enters network coverage, all buffered logs immediately synchronize with the Sensel portal without any data loss.",
       },
     ],
   },
@@ -375,76 +432,90 @@ const industriesDatabase: Record<string, IndustryDetailData> = {
 
   logistics: {
     slug: "logistics",
-    categoryLabel: "Intermodal Freight & Rail Wagons",
-    title: "Supply Chain, Rail Freight & Containers",
-    badge: "Solar Powered & Intermodal",
-    headline: "Continuous solar energy harvesting, 4G Dual eSIM & zero-maintenance asset visibility.",
-    description: "Non-powered trailers, railway freight wagons, and shipping containers spend months crossing national corridors without charging access. Sensel’s solar-powered IoT units harvest ambient light continuously, backed by rugged IP67 & IK08 impact ratings and multi-network roaming eSIMs for uninterrupted end-to-end visibility.",
-    challengeTitle: "The Intermodal Freight Challenge",
-    challengeText: "Non-powered assets such as railway wagons, ISO shipping containers, flatbed trailers, and genset chassis have no onboard electrical battery. Deploying standard battery trackers results in dead devices mid-transit, high battery replacement labor costs, and severe detention or demurrage penalties at rail sidings.",
-    solutionTitle: "Perpetual Solar-Powered Tracking",
-    solutionText: "Sensel’s AST4SLi integrates high-efficiency monocrystalline solar panels with an intelligent MPPT charging controller and a heavy-duty 7800 mAh battery. Operating perpetually under daylight, it provides continuous 4G LTE Cat 1 location updates, movement sensing, and tamper protection across thousands of kilometers.",
-    image: "/solution/solar-powered-asset-tracker.jpg",
+    categoryLabel: "Enterprise Logistics & Supply Chain",
+    title: "Logistics & Supply Chain Fleet Management",
+    badge: "Fleet-Smart™ Enterprise Telematics",
+    headline: "Fuel intelligence, journey risk management, automated gatepass, ETA tracking & bi-directional SAP sync.",
+    description: "Sensel delivers an integrated, enterprise-grade telematics ecosystem for long-haul freight, distribution fleets, and 3PL supply chains. Built to solve modern transport challenges, our Fleet-Smart™ platform combines high-precision fuel monitoring, digital gatepass workflows with customer notifications, automated trip scheduling, driver safety analytics, and seamless SAP/ERP data synchronization.",
+    challengeTitle: "The Modern Logistics Operational Challenge",
+    challengeText: "Logistics and freight enterprises contend with volatile diesel costs, unpredictable transit delays, cargo security threats, driver turnover, and manual gatehouse bottlenecks. Without real-time visibility and automated system integration, logistics managers face rampant fuel siphoning, harsh driving wear, disputed detention charges, and delayed customer deliveries.",
+    solutionTitle: "Sensel Fleet-Smart™ Comprehensive Logistics Suite",
+    solutionText: "Sensel’s unified Fleet-Smart™ suite synchronizes on-road vehicles with backend dispatch and enterprise ERPs. Leveraging certified hardware (VTX 10 C / VTX 10B) and dual-server cloud redundancy, our solution automates load dispatching, eliminates fuel theft, enforces route corridors with Journey Risk Management (JRM), sends live tracking links to consignees, and empowers drivers and transporters via dedicated mobile applications.",
+    image: "/solution/logistics/fleet-tracking-dashboard.png",
     stats: [
-      { value: "Infinite", label: "Solar Operational Life", desc: "Perpetually recharges under daylight" },
-      { value: "90+ Days", label: "Dark Autonomous Backup", desc: "Operates through overcast weather" },
-      { value: "4G Cat 1", label: "Dual eSIM Roaming", desc: "Multi-carrier national network coverage" },
-      { value: "IK08", label: "Impact Resistant", desc: "Withstands crane handling and impacts" },
+      { value: "99.5%", label: "Fuel Monitoring Precision", desc: "Digital sensors detect siphoning instantly" },
+      { value: "35%+", label: "Turnaround Time (TAT) Gain", desc: "Digital gatepass & automated routing" },
+      { value: "100%", label: "Bi-Directional SAP Integration", desc: "Automatic invoice & trip data sync" },
+      { value: "24x7", label: "Dual Cloud Redundancy", desc: "Zero downtime uninterrupted tracking" },
     ],
     useCases: [
       {
-        title: "Railway Freight Wagons",
-        desc: "Monitor wagon turnaround cycles, yard detention times, and siding arrival timestamps across rail freight corridors.",
-        icon: Package,
+        title: "Digital Gatepass & Consignee Delivery Intimation",
+        desc: "Automate outbound dispatch with OTP-based delivery verification, live tracking links, and real-time detention monitoring at customer unloading docks.",
+        icon: QrCode,
       },
       {
-        title: "ISO Shipping Containers",
-        desc: "Intermodal maritime and road container tracking with optical detachment sensors to detect unauthorized door access.",
-        icon: Radio,
+        title: "Journey Risk Management (JRM) & Hazard Alerts",
+        desc: "Pre-mapped transit corridors identifying accident blackspots, steep gradients, sharp blind curves, and approved safe parking/rest locations with in-cab alerts.",
+        icon: ShieldAlert,
       },
       {
-        title: "Heavy Flatbed & Utility Trailers",
-        desc: "Track trailer utilization, ensure balanced asset deployment, and locate idle unhitched equipment in staging yards.",
-        icon: Truck,
+        title: "Dynamic Route Optimization & Deviation Tracking",
+        desc: "Automated route planning, multi-destination load balancing, strict geofence corridor adherence, and instant alerts upon unauthorized route divergence.",
+        icon: Route,
       },
       {
-        title: "Demurrage & Detention Reduction",
-        desc: "Automated entry/exit timestamps when containers enter customer warehouses, eliminating contentious detention fines.",
-        icon: Clock,
+        title: "Driver Safety Scorecards & RAG Dashboards",
+        desc: "Track overspeeding, harsh acceleration, sudden braking, and excessive idling with composite Red-Amber-Green (RAG) driver performance ratings.",
+        icon: Gauge,
+      },
+      {
+        title: "Enterprise SAP / ERP Consignment Synchronization",
+        desc: "Bi-directional data exchange connecting SAP sales orders and invoices directly to vehicle allocations, gatepasses, and automated electronic Proof of Delivery (ePOD).",
+        icon: Database,
+      },
+      {
+        title: "Automated Vehicle Maintenance & Document Renewals",
+        desc: "Centralized tracking of insurance, national permits, fitness certificates, and pollution renewals alongside engine odometer-based preventative service schedules.",
+        icon: CalendarCheck,
       },
     ],
     pairedHardware: {
-      name: "AST4SLi Solar Asset Tracker",
-      model: "AST4SLi",
-      tagline: "Integrated Solar MPPT • IP67 Submersible • 4G Cat 1 • IK08 Impact",
-      image: "/solution/AST4SLi.png",
-      productHref: "/products/ast4sli",
-      datasheetUrl: "/solution/AST4SLi.pdf",
+      name: "VTX 10 C Commercial Telematics Unit",
+      model: "VTX 10 C / VTX 10B",
+      tagline: "AIS-140 Compliant • Digital Fuel Sensor Port • 2-Way Hands-Free Voice • Dual Server",
+      image: "/solution/VTX10c.png",
+      productHref: "/products/vtx10c",
+      datasheetUrl: "/solution/VTX10c.pdf",
       specs: [
-        { label: "Solar Panel", value: "Integrated high-efficiency monocrystalline solar cell" },
-        { label: "Internal Battery", value: "3.7V 6000–7800 mAh Long-Life Lithium-Ion" },
-        { label: "Dark Reserve", value: "Up to 90+ days without any sunlight exposure" },
-        { label: "Cellular Technology", value: "4G LTE Cat 1 with automatic 2G fallback" },
-        { label: "Enclosure Rating", value: "IP67 waterproof submersible & IK08 impact proof" },
-        { label: "Mounting Options", value: "Heavy-duty bolt mount / magnetic / weld bracket" },
+        { label: "Power Input", value: "9V to 36V DC wide operating range with transient surge protection" },
+        { label: "Sensor Support", value: "RS232/RS485 digital fuel sensors, temperature probes, RFID card reader" },
+        { label: "Safety Diagnostics", value: "Internal 3-axis accelerometer & gyroscope for driving violation detection" },
+        { label: "Cellular & Cloud", value: "4G LTE Cat 1 with 2G fallback & dual-host cloud server redundancy" },
+        { label: "Voice Communication", value: "Hands-free two-way voice calling & in-cabin multilingual audio playback" },
+        { label: "Engine Immobilizer", value: "Remote digital output to immobilize vehicle during unauthorized movement" },
       ],
     },
     faqs: [
       {
-        q: "What happens during monsoon or prolonged cloudy weather?",
-        a: "The AST4SLi includes a large 6000–7800 mAh internal lithium battery capable of sustaining continuous operation for up to 90+ days in total darkness without any sunlight.",
+        q: "How does Sensel's fuel monitoring system prevent diesel theft and siphoning in logistics fleets?",
+        a: "Sensel connects high-precision digital capacitive fuel sensors directly to the VTX 10 C telematics unit. The system continuously samples fuel volume with millimeter precision, cross-referencing fuel level with GPS speed and engine ignition. If an abrupt fuel drop is detected—whether the vehicle is parked in a transit yard or idling at a highway stop—the system immediately sounds an in-cab buzzer, fires SMS/email alerts to fleet dispatchers, and records the exact volume, timestamp, and location coordinates.",
       },
       {
-        q: "How does the tracker attach to shipping containers or railway wagons?",
-        a: "We offer three mounting methods: heavy-duty structural bolt brackets, ultra-strong rare-earth magnetic brackets, and weldable industrial steel brackets for permanent attachment.",
+        q: "How does the Digital Gatepass workflow work and how are customers notified?",
+        a: "When a vehicle is loaded and assigned to an invoice, the dispatcher generates a Digital Gatepass in the Sensel portal. The customer receives an automated SMS and email containing a secure live-tracking link, vehicle details, and estimated time of arrival (ETA). Upon arrival at the destination, the consignee verifies the shipment using an OTP-based authentication workflow, accurately logging entry, unloading, and departure timestamps to eliminate detention disputes.",
       },
       {
-        q: "Can the device withstand crane loading shocks and outdoor weather?",
-        a: "Yes. The housing is constructed from high-grade UV-resistant industrial polycarbonate with an IK08 impact rating and IP67 waterproof submersible certification.",
+        q: "How does Sensel integrate with enterprise SAP / ERP systems?",
+        a: "Sensel provides robust REST APIs and direct database connectors for bi-directional SAP and ERP synchronization. Sales orders and delivery notes generated in SAP automatically populate available truck schedules in Sensel LogiFlow. Once the vehicle departs, real-time GPS locations, trip milestones, and electronic Proof of Delivery (ePOD) confirmations are synced back into SAP without manual intervention.",
       },
       {
-        q: "Does the AST4SLi work when freight crosses state or national borders?",
-        a: "Yes. The device includes a Dual M2M eSIM that automatically roams between tier-1 cellular providers, connecting to whichever network is strongest.",
+        q: "What is Journey Risk Management (JRM) and what features does it include?",
+        a: "Journey Risk Management (JRM) is an advanced safety framework that maps transportation corridors to identify high-risk road segments. Sensel's JRM maps accident blackspots, blind corners, steep descents, hazardous rail crossings, and authorized resting/parking hubs. As the vehicle approaches high-risk zones, the VTX 10 C delivers real-time voice alerts to the driver while dispatchers monitor corridor adherence on a dedicated JRM Supervisor Dashboard.",
+      },
+      {
+        q: "What mobile applications does Sensel provide for logistics operations?",
+        a: "Sensel provides an integrated suite of purpose-built mobile applications: the Driver App (for viewing assigned trip sheets, turn-by-turn navigation, reporting delays, and recording delivery/return articles), the Transporter App (for 3PL fleet owners to monitor leased trucks and performance), the Security/Gatepass App (for yard security to scan and validate vehicle entry/exit), and the Administrator/Supervisor App (for fleet managers to monitor live violations and trip exceptions on the go).",
       },
     ],
   },
@@ -730,6 +801,965 @@ export default function IndustryDetailPage({ params }: { params: { slug: string 
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
+          LOGISTICS DEDICATED 11 CORE SOLUTIONS & FEATURES SUITE
+          ═══════════════════════════════════════════════════════════════ */}
+      {data.slug === "logistics" && (
+        <section className="py-16 sm:py-24 bg-[#070b14] border-b border-slate-800 relative">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            
+            {/* Section Header */}
+            <div className="max-w-3xl mx-auto text-center space-y-3 mb-14 sm:mb-16">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-primary/15 text-primary border border-primary/30">
+                <Sparkles className="w-3.5 h-3.5 text-primary" />
+                Fleet-Smart™ Enterprise Logistics
+              </span>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+                Comprehensive Logistics Fleet Management &amp; Operational Telematics
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                An enterprise-grade telematics ecosystem uniting road vehicles, drivers, dispatchers, and SAP ERP systems to guarantee on-time delivery, slash diesel wastage, and eliminate transit risk.
+              </p>
+            </div>
+
+            {/* 11 Pillars Bento Layout */}
+            <div className="space-y-8 lg:space-y-10">
+
+              {/* ─────────────────────────────────────────────────────────
+                  1. FUEL MONITORING & ANTI-THEFT
+                  ───────────────────────────────────────────────────────── */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  <div className="lg:col-span-7 space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/30">
+                        <Fuel className="w-3.5 h-3.5 text-amber-400" />
+                        Pillar 01 • Anti-Siphoning &amp; OPEX Control
+                      </span>
+                    </div>
+
+                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                      High-Precision Fuel Monitoring &amp; Theft Detection
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Fuel constitutes 40–50% of commercial transport expenditure. Sensel’s digital capacitive probes deliver 99.5% volumetric accuracy, cross-referencing fuel level fluctuations against ignition states, engine load, and GPS speed to stop fuel pilferage in its tracks.
+                    </p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Real-Time Fuel Level Tracking</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Continuous millimeter-accurate fuel volume updates with temperature compensation.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Consumption &amp; Mileage Analytics</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Automated km/litre and litre/hour efficiency benchmarks across routes, loads, and drivers.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Fuel Theft &amp; Abnormal Drop Alerts</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Immediate sirens and instant SMS/app alerts upon unauthorized siphoning while parked or running.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Refueling &amp; Draining Reports</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Detailed logs verifying exact volume filled, fuel station location timestamp, and initial vs. final levels.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-5">
+                    <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-2xl group">
+                      <Image
+                        src="/solution/image23.png"
+                        alt="Sensel Real-Time Fuel Monitoring and Anti-Theft Telematics"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 500px"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-md border border-white/10 rounded-xl p-3">
+                        <span className="text-[10px] font-mono text-amber-400 uppercase tracking-wider block">Real-Time Verification</span>
+                        <p className="text-xs font-bold text-white">99.5% Volumetric Precision Digital Sensor</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  2. SAFETY DASHBOARD & DRIVER BEHAVIOR
+                  ───────────────────────────────────────────────────────── */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-red-400/50 transition-all duration-300">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  <div className="lg:col-span-5 order-2 lg:order-1">
+                    <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-2xl group">
+                      <Image
+                        src="/solution/logistics/supervisor-violation-panel.png"
+                        alt="Sensel Safety Dashboard and Supervisor Violation Overview"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 500px"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-md border border-white/10 rounded-xl p-3">
+                        <span className="text-[10px] font-mono text-red-400 uppercase tracking-wider block">Live Violation Panel</span>
+                        <p className="text-xs font-bold text-white">Supervisor Safety Dashboard &amp; RAG Scores</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-7 space-y-4 order-1 lg:order-2">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-red-500/15 text-red-300 border border-red-400/30">
+                        <Gauge className="w-3.5 h-3.5 text-red-400" />
+                        Pillar 02 • Risk Mitigation &amp; Safety
+                      </span>
+                    </div>
+
+                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                      Safety Dashboard &amp; Driver Behavior Monitoring
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Powered by high-frequency 3-axis accelerometers and gyroscopic sensors, the Safety Dashboard detects risky driving maneuvers second-by-second. Supervisors receive immediate violation feeds while drivers are scored automatically on a Red-Amber-Green (RAG) safety scale.
+                    </p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Overspeeding &amp; Corridor Limits</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Dynamic road speed limit enforcement with audible in-cab buzzer warnings.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Harsh Braking &amp; Acceleration</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Granular G-force logging to protect cargo integrity, reduce brake wear, and conserve fuel.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Harsh Cornering &amp; Roll-Over Risk</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Multi-axis lateral tilt detection to prevent trailer rollovers on expressway ramps.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-red-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Automated Driver RAG Scorecards</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Comprehensive weekly/monthly driver safety ranking to incentivize defensive driving.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  3 & 4. GATEPASS MANAGEMENT + ETA & DELAY ALERTS (2-COL)
+                  ───────────────────────────────────────────────────────── */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                {/* 3. Gatepass Management */}
+                <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-cyan-400/50 transition-all duration-300 flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-400/30">
+                        <QrCode className="w-3.5 h-3.5 text-cyan-400" />
+                        Pillar 03 • Yard Automation
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Digital Gatepass Management &amp; OTP Verification
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Replace physical paperwork and congestion at factory or warehouse entry gates. Sensel generates tamper-proof Digital Gatepasses synced to invoice loads, dispatching instant customer notifications and live vehicle tracking links.
+                    </p>
+
+                    <div className="space-y-2.5 pt-2">
+                      <div className="flex items-start gap-2 bg-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Automated Customer Dispatch Notifications</p>
+                          <p className="text-[11px] text-slate-400">Sends SMS and email with consignee tracking links and driver contact details upon gate release.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2 bg-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">OTP-Based Customer Delivery Authentication</p>
+                          <p className="text-[11px] text-slate-400">Secured delivery confirmation requiring consignee OTP validation before unloading status triggers.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2 bg-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Turnaround Time (TAT) &amp; Detention Tracking</p>
+                          <p className="text-[11px] text-slate-400">Automated geofence timestamps for gate entry, dock placement, unloading duration, and departure.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* 4. ETA & Delay Alerts */}
+                <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-sky-400/50 transition-all duration-300 flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-sky-500/15 text-sky-300 border border-sky-400/30">
+                        <Clock className="w-3.5 h-3.5 text-sky-400" />
+                        Pillar 04 • SLA Assurance
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Predictive ETA &amp; Automated Delay Notifications
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Eliminate blind spots between dispatch and arrival. Sensel’s dynamic ETA engine evaluates real-time traffic congestion, highway tolls, driver rest halts, and terrain to maintain continuous delivery accuracy.
+                    </p>
+
+                    <div className="space-y-2.5 pt-2">
+                      <div className="flex items-start gap-2 bg-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Dynamic Estimated Arrival Times (ETA)</p>
+                          <p className="text-[11px] text-slate-400">Live recalculation of arrival windows factoring highway speeds and remaining transit distance.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2 bg-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Proactive Delay &amp; Stoppage Alerts</p>
+                          <p className="text-[11px] text-slate-400">Instant notification to dispatchers when vehicles encounter unpredicted bottlenecks or prolonged halts.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2 bg-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Delivery Promise SLA Tracking</p>
+                          <p className="text-[11px] text-slate-400">Benchmarking on-time delivery percentages (OTIF) across transporters, regional lanes, and customer DCs.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  5 & 6. ROUTE OPTIMIZATION + JOURNEY RISK MANAGEMENT (JRM)
+                  ───────────────────────────────────────────────────────── */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-emerald-400/50 transition-all duration-300">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  <div className="lg:col-span-7 space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+                        <Route className="w-3.5 h-3.5 text-emerald-400" />
+                        Pillars 05 &amp; 06 • Transit Intelligence
+                      </span>
+                    </div>
+
+                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                      Route Optimization, Corridor Geofencing &amp; Journey Risk Management (JRM)
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Sensel pairs automated multi-destination route planning with proactive Journey Risk Management. Logistics corridors are pre-mapped with designated accident blackspots, blind curves, steep mountain descents, and approved night-stay parking places.
+                    </p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Multi-Destination Route Planning</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Sequential drop optimization balancing vehicle cubic capacity, weight limits, and toll costs.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Corridor Deviation Monitoring</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Instant alerts when vehicles stray outside prescribed highway corridors or enter unapproved detour routes.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Accident Blackspot &amp; Hazard Alerts</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Real-time voice and dash warnings as vehicles approach documented high-fatality accident zones.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Approved Safe Parking &amp; Rest Areas</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Geo-tagged safe rest stops enforcing mandatory driver rest hours while discouraging risky roadside halts.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-5">
+                    <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-2xl group">
+                      <Image
+                        src="/solution/logistics/jrm-route-risk.png"
+                        alt="Journey Risk Management JRM Route Mapping and Hazard Blackspots"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 500px"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-3 left-3 right-3 bg-black/75 backdrop-blur-md border border-white/10 rounded-xl p-3">
+                        <span className="text-[10px] font-mono text-emerald-400 uppercase tracking-wider block">JRM Mapping</span>
+                        <p className="text-xs font-bold text-white">Source-to-Destination Risk Assessment</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  7. MOBILE APPLICATIONS SUITE
+                  ───────────────────────────────────────────────────────── */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-purple-400/50 transition-all duration-300">
+                <div className="max-w-3xl mb-8 space-y-3">
+                  <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-purple-500/15 text-purple-300 border border-purple-400/30">
+                    <Smartphone className="w-3.5 h-3.5 text-purple-400" />
+                    Pillar 07 • Role-Based Ecosystem
+                  </span>
+                  <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
+                    Dedicated Mobile Applications Suite
+                  </h3>
+                  <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    Sensel provides customized, lightweight mobile apps tailored for every operational stakeholder in the logistics lifecycle—connecting on-ground teams with cloud dispatchers in real time.
+                  </p>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                  {/* Driver App */}
+                  <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-purple-400/40 transition-colors space-y-3">
+                    <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
+                      <Truck className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">Driver App</h4>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Drivers view allocated trip sheets, navigate via approved routes, capture customer OTPs, record deliveries, and report return articles directly from the vehicle cab.
+                    </p>
+                    <ul className="text-[11px] text-slate-400 space-y-1 pt-1">
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Allocated Trip Sheets</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Electronic POD (ePOD)</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Article Return Logging</li>
+                    </ul>
+                  </div>
+
+                  {/* Transporter App */}
+                  <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-purple-400/40 transition-colors space-y-3">
+                    <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
+                      <Users className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">Transporter App</h4>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Dedicated portal for 3PL fleet vendors to accept freight indents, assign their own drivers, track payment settlement readiness, and monitor leased vehicle availability.
+                    </p>
+                    <ul className="text-[11px] text-slate-400 space-y-1 pt-1">
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Fleet Capacity Indenting</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Driver Re-assignment</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Contractor Performance</li>
+                    </ul>
+                  </div>
+
+                  {/* Security / Gatepass App */}
+                  <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-purple-400/40 transition-colors space-y-3">
+                    <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
+                      <Shield className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">Security &amp; Gatepass App</h4>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Empowers yard security to scan digital QR gatepasses, record odometer readings, verify container seal integrity, and log gate entry/exit timestamps instantly.
+                    </p>
+                    <ul className="text-[11px] text-slate-400 space-y-1 pt-1">
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> QR Code Gate Scanning</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Container Seal Verification</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Paperless Gate Log</li>
+                    </ul>
+                  </div>
+
+                  {/* Administrator App */}
+                  <div className="bg-white/5 border border-white/10 rounded-2xl p-5 hover:border-purple-400/40 transition-colors space-y-3">
+                    <div className="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center font-bold">
+                      <Sliders className="w-5 h-5" />
+                    </div>
+                    <h4 className="text-base font-bold text-white">Admin &amp; Supervisor App</h4>
+                    <p className="text-xs text-slate-300 leading-relaxed">
+                      Executive dashboard for logistics directors and dispatch supervisors to monitor fleet health, receive emergency panic SOS triggers, and manage route exceptions on mobile.
+                    </p>
+                    <ul className="text-[11px] text-slate-400 space-y-1 pt-1">
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Live Exception Feeds</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Panic SOS Emergency Alerts</li>
+                      <li className="flex items-center gap-1.5"><Check className="w-3 h-3 text-purple-400" /> Real-time Fleet Replay</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  8 & 9. TRIP MANAGEMENT + SAP INTEGRATION
+                  ───────────────────────────────────────────────────────── */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                {/* 8. Trip Management & Safe to Load */}
+                <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-blue-400/50 transition-all duration-300 flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-400/30">
+                        <Workflow className="w-3.5 h-3.5 text-blue-400" />
+                        Pillar 08 • Operations Lifecycle
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Trip Management, Load Allocation &amp; Safe to Load (STL)
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Manage trips from automatic dispatch creation to delivery sign-off. Incorporates pre-dispatch Safe to Load (STL) checklists to inspect vehicle fitness, tyre conditions, and driver sobriety before wheels roll.
+                    </p>
+
+                    <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-md my-3 group">
+                      <Image
+                        src="/solution/logistics/safe-to-load-dashboard.png"
+                        alt="Safe to Load STL Dashboard and Trip Allocation Management"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 768px) 100vw, 500px"
+                      />
+                    </div>
+
+                    <div className="space-y-2 pt-1">
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
+                        <span>Automated invoice-to-truck load balancing by weight &amp; cubic volume</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
+                        <span>Safe to Load (STL) digital inspection checklist verification</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-blue-400 shrink-0" />
+                        <span>Contractor-wise trip performance, SLA adherence, and transit billing</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* 9. SAP Integration */}
+                <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-indigo-400/50 transition-all duration-300 flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-indigo-500/15 text-indigo-300 border border-indigo-400/30">
+                        <Database className="w-3.5 h-3.5 text-indigo-400" />
+                        Pillar 09 • Enterprise Connectivity
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Bi-Directional SAP &amp; Enterprise ERP Integration
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Sensel seamlessly bridges plant-floor ERP transactions with physical transportation. Sales orders, billing documents, and consignment manifests generated in SAP flow automatically into Sensel dispatch, returning live vehicle coordinates and POD confirmation without manual entry.
+                    </p>
+
+                    <div className="space-y-3 pt-2">
+                      <div className="bg-white/5 border border-white/5 rounded-xl p-3.5">
+                        <div className="flex items-center gap-2 text-indigo-300 font-bold text-xs mb-1">
+                          <Share2 className="w-3.5 h-3.5" />
+                          <span>Outbound Consignment Auto-Sync</span>
+                        </div>
+                        <p className="text-[11px] text-slate-300">Invoices and delivery orders in SAP automatically create vehicle allocations and digital gatepasses in Sensel LogiFlow.</p>
+                      </div>
+
+                      <div className="bg-white/5 border border-white/5 rounded-xl p-3.5">
+                        <div className="flex items-center gap-2 text-indigo-300 font-bold text-xs mb-1">
+                          <Clock className="w-3.5 h-3.5" />
+                          <span>Live In-Transit Status Sync to SAP</span>
+                        </div>
+                        <p className="text-[11px] text-slate-300">Vehicle location milestones, checkpoint crossings, and dynamic ETA updates write back to SAP sales documents in real time.</p>
+                      </div>
+
+                      <div className="bg-white/5 border border-white/5 rounded-xl p-3.5">
+                        <div className="flex items-center gap-2 text-indigo-300 font-bold text-xs mb-1">
+                          <CheckCircle2 className="w-3.5 h-3.5" />
+                          <span>Electronic Proof of Delivery (ePOD)</span>
+                        </div>
+                        <p className="text-[11px] text-slate-300">OTP-validated consignee delivery timestamps and exception notes update SAP customer accounts immediately to accelerate billing cycles.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  10 & 11. DRIVER MANAGEMENT + VEHICLE SERVICE & RENEWALS
+                  ───────────────────────────────────────────────────────── */}
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                {/* 10. Driver Management (DVM) */}
+                <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-emerald-400/50 transition-all duration-300 flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+                        <Users className="w-3.5 h-3.5 text-emerald-400" />
+                        Pillar 10 • Workforce Governance
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Driver Management &amp; Profile Verification (DVM)
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Centralize driver KYC, license validations, emergency contacts, and historical trip assignments in a unified Driver and Vehicle Management (DVM) repository.
+                    </p>
+
+                    <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-md my-3 group">
+                      <Image
+                        src="/solution/logistics/vehicle-driver-maintenance.png"
+                        alt="Driver and Vehicle Management DVM Dashboard"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 768px) 100vw, 500px"
+                      />
+                    </div>
+
+                    <div className="space-y-2 pt-1">
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                        <span>Driver licensing expiry alerts and commercial endorsement checks</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                        <span>RFID driver authentication to prevent uncertified vehicle operation</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                        <span>Continuous driver violation records and safety incident tracking</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                {/* 11. Vehicle Service & Renewals Management */}
+                <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300 flex flex-col justify-between">
+                  <div className="space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/30">
+                        <CalendarCheck className="w-3.5 h-3.5 text-amber-400" />
+                        Pillar 11 • Asset Lifecycle &amp; Compliance
+                      </span>
+                    </div>
+
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Vehicle Service &amp; Document Renewals Management
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Prevent vehicle impounding, regulatory fines, and unexpected breakdown costs with automated maintenance scheduling and statutory document expiry reminders.
+                    </p>
+
+                    <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-md my-3 group">
+                      <Image
+                        src="/solution/logistics/service-renewal-reminders.png"
+                        alt="Service and Renewal Reminder Panel in Sensel Fleet-Smart"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-500"
+                        sizes="(max-width: 768px) 100vw, 500px"
+                      />
+                    </div>
+
+                    <div className="space-y-2 pt-1">
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                        <span>Odometer &amp; engine-hour based preventive maintenance triggers</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                        <span>Automated renewal alerts for Insurance, Fitness, Permits &amp; PUC</span>
+                      </div>
+                      <div className="flex items-center gap-2 text-xs text-slate-300">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                        <span>Audit-ready compliance records for enterprise fleet inspections</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
+
+              {/* ─────────────────────────────────────────────────────────
+                  ENTERPRISE INFRASTRUCTURE & DUAL-SERVER REDUNDANCY
+                  ───────────────────────────────────────────────────────── */}
+              <div className="rounded-3xl border border-primary/30 bg-gradient-to-r from-primary/10 via-slate-900/90 to-primary/5 p-6 sm:p-8 lg:p-10 backdrop-blur-2xl">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  <div className="lg:col-span-8 space-y-3">
+                    <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-primary/20 text-primary border border-primary/40">
+                      <ShieldCheck className="w-3.5 h-3.5 text-primary" />
+                      Carrier-Grade Infrastructure
+                    </span>
+                    <h3 className="text-xl sm:text-2xl font-extrabold text-white tracking-tight">
+                      Dual-Host Cloud Server Redundancy &amp; Second-by-Second Data Logging
+                    </h3>
+                    <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                      Logistics operations never sleep. Sensel runs on proprietary Dual-Host server architecture: all telemetry and trip data are simultaneously replicated across two geographically independent data centers. In the event of network disruption or server failover, operations transition instantly without data loss or tracking blackouts.
+                    </p>
+                    <div className="flex flex-wrap gap-4 pt-2 text-xs text-slate-300">
+                      <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-primary" /> 99.99% Guaranteed Cloud Uptime</span>
+                      <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-primary" /> AIS-140 &amp; IVMS Compliant Hardware</span>
+                      <span className="flex items-center gap-1.5"><CheckCircle2 className="w-4 h-4 text-primary" /> Bank-Grade SSL &amp; Role-Based Security</span>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-4 flex justify-center">
+                    <div className="relative aspect-square w-48 sm:w-56 rounded-2xl overflow-hidden border border-white/10 bg-slate-950 shadow-2xl p-4 flex flex-col items-center justify-center text-center">
+                      <div className="w-14 h-14 rounded-2xl bg-primary/20 border border-primary/40 flex items-center justify-center text-primary mb-3">
+                        <Activity className="w-7 h-7 animate-pulse" />
+                      </div>
+                      <p className="text-2xl font-black text-white">24/7/365</p>
+                      <p className="text-xs text-slate-400 mt-1">Dual-Host Redundancy</p>
+                      <span className="mt-3 text-[10px] font-mono text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2 py-0.5 rounded-full">
+                        Zero Downtime Architecture
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+      )}
+
+      {/* ═══════════════════════════════════════════════════════════════
+          CONSTRUCTION DEDICATED 3 CORE SOLUTIONS SPOTLIGHT
+          (A. Wired Vehicle Telematics, B. Fuel Monitoring, C. Work Hour Monitoring)
+          ═══════════════════════════════════════════════════════════════ */}
+      {data.slug === "construction" && (
+        <section className="py-16 sm:py-24 bg-[#070b14] border-b border-slate-800 relative">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div className="max-w-3xl mx-auto text-center space-y-3 mb-14 sm:mb-16">
+              <span className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-primary/15 text-primary border border-primary/30">
+                <Sparkles className="w-3.5 h-3.5 text-primary" />
+                Comprehensive Solutions Suite
+              </span>
+              <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
+                Complete Construction Telematics &amp; Machine Intelligence
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                A unified ecosystem purpose-built for heavy contractors, infrastructure builders, and equipment rental providers.
+              </p>
+            </div>
+
+            {/* 3 Pillar Bento Grid */}
+            <div className="space-y-8 lg:space-y-10">
+              
+              {/* Solution A: Wired Vehicle Telematics */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-primary/50 transition-all duration-300">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  
+                  <div className="lg:col-span-5">
+                    <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-2xl group">
+                      <Image
+                        src="/solution/image21.png"
+                        alt="Wired Vehicle Telematics for Construction Trucks and Equipment"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 500px"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-3 left-3 right-3 bg-black/70 backdrop-blur-md border border-white/10 rounded-xl p-2.5">
+                        <span className="text-[10px] font-mono text-cyan-400 uppercase tracking-wider block">Solution A</span>
+                        <p className="text-xs font-bold text-white">Wired Fleet Telematics (VTX 10 C)</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-7 space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-cyan-500/15 text-cyan-300 border border-cyan-400/30">
+                        <Truck className="w-3.5 h-3.5 text-cyan-400" />
+                        Fleet Visibility &amp; Safety
+                      </span>
+                    </div>
+
+                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                      Wired Vehicle Telematics &amp; Fleet Logistics
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Equip road tippers, transit mixers, dumpers, and support commercial fleets with high-frequency wired telematics engineered for rugged infrastructure sites.
+                    </p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Real-Time Vehicle Tracking</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Live GPS location and full fleet visibility across remote project sites.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Route &amp; Geofence Monitoring</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Corridor alerts, unauthorized route deviation flags, and automated dump zone logs.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Vehicle Utilization &amp; Movement</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Movement analytics, haul cycle trips, and active travel vs. queue wait times.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Driving Behavior &amp; Scorecards</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Harsh acceleration, overspeeding alerts, sudden braking, and operator safety scores.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3 sm:col-span-2">
+                        <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Fleet Activity Reports &amp; Improved Coordination</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Executive shift logs, historical trip replays, and automated dispatcher reports to boost fleet productivity.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              {/* Solution B: Fuel Monitoring */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-amber-400/50 transition-all duration-300">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  
+                  <div className="lg:col-span-7 space-y-4 order-2 lg:order-1">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-amber-500/15 text-amber-300 border border-amber-400/30">
+                        <Fuel className="w-3.5 h-3.5 text-amber-400" />
+                        Anti-Theft &amp; OPEX Control
+                      </span>
+                    </div>
+
+                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                      High-Precision Fuel Monitoring &amp; Anti-Siphoning
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Fuel accounts for over 40% of construction fleet operating expenses. Sensel delivers digital sensor integration that eliminates diesel theft and optimizes consumption.
+                    </p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Real-Time Fuel Level Tracking</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Millimeter-level capacitive fuel probes providing continuous tank volume data.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Fuel Consumption Analysis</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Correlate fuel consumed with actual distance travelled, working hours, and workload.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Fuel Theft &amp; Abnormal Drop Alerts</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Instant sirens and SMS/app notifications upon unauthorized fuel siphoning while parked or running.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Fuel Filling &amp; Draining Reports</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Exact volume, location timestamp, and initial/final levels for every diesel refueling event.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3 sm:col-span-2">
+                        <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Equipment-Wise Fuel Utilization &amp; Cost Reduction</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Benchmarking fuel burn per hour across excavators, loaders, gensets, and tippers to curb operating costs.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-5 order-1 lg:order-2">
+                    <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-2xl group">
+                      <Image
+                        src="/solution/image23.png"
+                        alt="Fuel Monitoring and Telematics Analytics for Construction Fleets"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 500px"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-3 left-3 right-3 bg-black/70 backdrop-blur-md border border-white/10 rounded-xl p-2.5">
+                        <span className="text-[10px] font-mono text-amber-400 uppercase tracking-wider block">Solution B</span>
+                        <p className="text-xs font-bold text-white">Digital Fuel Intelligence &amp; Siphon Protection</p>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+              {/* Solution C: Work Hour Monitoring */}
+              <div className="bg-slate-900/85 border border-slate-700/80 p-6 sm:p-8 lg:p-10 rounded-3xl shadow-2xl backdrop-blur-xl hover:border-emerald-400/50 transition-all duration-300">
+                <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                  
+                  <div className="lg:col-span-5">
+                    <div className="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-slate-700 bg-slate-950 shadow-2xl group">
+                      <Image
+                        src="/solution/image22.png"
+                        alt="Machine Work Hour Monitoring for Construction Equipment"
+                        fill
+                        unoptimized
+                        className="object-cover group-hover:scale-105 transition-transform duration-700"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 40vw, 500px"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent pointer-events-none" />
+                      <div className="absolute bottom-3 left-3 right-3 bg-black/70 backdrop-blur-md border border-white/10 rounded-xl p-2.5">
+                        <span className="text-[10px] font-mono text-emerald-400 uppercase tracking-wider block">Solution C</span>
+                        <p className="text-xs font-bold text-white">Work Hour Monitoring (AST3Rc)</p>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="lg:col-span-7 space-y-4">
+                    <div className="flex items-center gap-2">
+                      <span className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-300 border border-emerald-400/30">
+                        <Timer className="w-3.5 h-3.5 text-emerald-400" />
+                        Zero-Wiring Equipment Oversight
+                      </span>
+                    </div>
+
+                    <h3 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight leading-snug">
+                      Engine Running Hour &amp; Machine Utilization
+                    </h3>
+
+                    <p className="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                      Powered by 3-axis solid-state vibration sensing and a 5200 mAh rechargeable battery, AST3Rc monitors machine runtime without touching vehicle electrical systems or voiding OEM warranties.
+                    </p>
+
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Engine Running Hour Monitoring</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Automated engine ON/OFF runtime logging via high-sensitivity vibration detection.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Actual Operating Hours vs. Idling</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Distinguish between true productive machine duty cycles and excessive engine idling.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Engine OFF Time &amp; Site Analysis</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Track prolonged downtime, unapproved halts, and night-time machinery shutoff patterns.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Equipment Utilization Reports</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Shift-wise and machine-wise utilization analytics to balance site equipment allocation.</p>
+                        </div>
+                      </div>
+
+                      <div className="flex items-start gap-2.5 bg-white/5 border border-white/5 rounded-xl p-3 sm:col-span-2">
+                        <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+                        <div>
+                          <p className="text-xs font-bold text-white">Identification of Underutilized Machinery &amp; Better Maintenance</p>
+                          <p className="text-[11px] text-slate-400 mt-0.5 leading-snug">Redeploy dormant assets across project sites and automate preventive lubrication and maintenance planning based on true operational hours.</p>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+        </section>
+      )}
+
+      {/* ═══════════════════════════════════════════════════════════════
           OPERATIONAL USE CASES (4 BENTO CARDS)
           ═══════════════════════════════════════════════════════════════ */}
       <section className="py-16 sm:py-24 bg-[#070b14] border-b border-slate-800">
@@ -976,18 +2006,14 @@ export default function IndustryDetailPage({ params }: { params: { slug: string 
 
             {/* Quick Contact Info */}
             <div className="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400">
-              <span className="flex items-center gap-1.5">
+              <a href="mailto:info@sensel.in" className="flex items-center gap-1.5 hover:text-white transition-colors">
                 <Mail className="h-3.5 w-3.5 text-primary" />
-                <span>sales@sensel.in</span>
-              </span>
-              <span className="flex items-center gap-1.5">
+                <span>info@sensel.in</span>
+              </a>
+              <a href="tel:+917676100900" className="flex items-center gap-1.5 hover:text-white transition-colors">
                 <Phone className="h-3.5 w-3.5 text-emerald-400" />
-                <span>+91 80 4166 3390</span>
-              </span>
-              <span className="flex items-center gap-1.5">
-                <Award className="h-3.5 w-3.5 text-amber-400" />
-                <span>Frost &amp; Sullivan Award Winner</span>
-              </span>
+                <span>+91-7676100900</span>
+              </a>
             </div>
 
           </div>

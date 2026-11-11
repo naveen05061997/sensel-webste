@@ -32,7 +32,9 @@ import {
   Clock,
   Thermometer,
   Layers,
-  AlertTriangle
+  AlertTriangle,
+  Fuel,
+  QrCode
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
 
@@ -72,42 +74,42 @@ const industriesData: IndustryItem[] = [
     categoryLabel: "Heavy Industry",
     title: "Construction & Infrastructure",
     slug: "construction",
-    badge: "Heavy Machinery & Rentals",
-    headline: "Automated engine runtime logs, theft prevention & precision rental billing.",
-    description: "Heavy equipment on remote construction sites operates under extreme dust, vibration, and minimal digital oversight. Sensel combines vibration-based engine sensing with autonomous long-life trackers to accurately log real working hours, curb idling, eliminate billing disputes, and prevent unauthorized machinery movement.",
-    image: "/solution/work-hour-meter.png",
-    fallbackImage: "/solution/work-hour-meter.png",
+    badge: "Fleets & Heavy Machinery",
+    headline: "Wired vehicle telematics, fuel intelligence & engine work-hour monitoring.",
+    description: "From earthmovers and cranes to concrete transit mixers and tipper fleets, Sensel delivers complete telematics: wired tracking, digital fuel level anti-siphoning monitoring, and wire-free vibration work-hour meters to optimize heavy equipment productivity.",
+    image: "/solution/work-hour-site-efficiency.png",
+    fallbackImage: "/solution/work-hour-site-efficiency.png",
     stats: [
-      { value: "35%+", label: "Idle Time Reduction" },
-      { value: "100%", label: "Rental Dispute Resolution" },
-      { value: "15–25 Mo", label: "Autonomous Battery Run" },
+      { value: "99.5%", label: "Fuel Level Precision" },
+      { value: "100%", label: "Zero-Wiring Billing" },
+      { value: "30%+", label: "Idle & TAT Reduction" },
     ],
     capabilities: [
       {
+        icon: Truck,
+        title: "Wired Vehicle Telematics",
+        desc: "Live GPS route tracking, trip cycle analytics, and driver behavior scoring for tippers and transit mixers.",
+      },
+      {
+        icon: Gauge,
+        title: "Digital Fuel Monitoring",
+        desc: "High-accuracy capacitive fuel probes with instant drop alerts to prevent diesel theft on remote sites.",
+      },
+      {
         icon: Activity,
-        title: "Vibration Engine Detection",
-        desc: "Accurately detects actual machine working hours without touching vehicle electrical wiring.",
-      },
-      {
-        icon: ShieldCheck,
-        title: "Anti-Theft Vibration Alert",
-        desc: "Instant SMS & app alerts upon unauthorized movement, tampering, or off-hours operation.",
-      },
-      {
-        icon: FileText,
-        title: "Automated Rental Billing",
-        desc: "Export certified machine utilization reports for daily/hourly equipment rental invoicing.",
+        title: "Work Hour & Idle Sensing",
+        desc: "Wire-free vibration-based machine runtime logging for dispute-free rental billing and maintenance planning.",
       },
     ],
     pairedHardware: {
-      name: "AST3Rc Work Hour Tracker",
-      model: "AST3Rc",
-      tagline: "5200 mAh Rechargeable • Vibration Engine Sensing",
+      name: "VTX 10 C & AST3Rc Suite",
+      model: "VTX 10 C + AST3Rc",
+      tagline: "Wired Telematics + Fuel Sensing & Wire-Free Work Hour Meters",
       href: "/products/ast3rc",
       image: "/solution/AST3Rc.png",
-      badge: "Asset-Smart™ Series",
+      badge: "Fleet & Asset Smart",
     },
-    solutionHref: "/solutions/work-hour-monitor",
+    solutionHref: "/industries/construction",
   },
   {
     id: "mining",
@@ -155,45 +157,45 @@ const industriesData: IndustryItem[] = [
   {
     id: "cold-chain",
     category: "coldchain",
-    categoryLabel: "Cold Chain & Pharma",
-    title: "Cold Chain Logistics & Pharmaceuticals",
+    categoryLabel: "Last-Mile Cold Chain",
+    title: "Last-Mile Cold Chain Logistics",
     slug: "cold-chain",
-    badge: "Temperature Controlled",
-    headline: "±0.5°C real-time thermal monitoring, excursion alerts & zero spoilage compliance.",
-    description: "Transporting vaccines, biologics, dairy, and perishable food requires strict temperature continuity. Sensel’s IoT sensors deliver real-time multi-zone thermal logging, door open/close alerts, power failure detection, and automated compliance reports to ensure complete regulatory compliance from warehouse to dispensary.",
+    badge: "Real-Time Temperature & Portal Tracker",
+    headline: "Live temperature status, deviation alerts & delivery route tracking on the Sensel Portal.",
+    description: "Refrigerated last-mile delivery vehicles transporting vaccines, pharmaceuticals, dairy, and frozen foods require continuous temperature vigilance. Sensel’s Portal Tracker delivers live thermal status, instant deviation alerts, turn-by-turn route tracking, and automated trip-wise compliance reports.",
     image: "/solution/rechargeable-asset-tracker.jpg",
     fallbackImage: "/solution/rechargeable-asset-tracker.jpg",
     stats: [
-      { value: "±0.5°C", label: "Sensor Thermal Accuracy" },
-      { value: "0%", label: "Cargo Spoilage Audit" },
-      { value: "10+ Mo", label: "Continuous Battery Life" },
+      { value: "±0.5°C", label: "Sensor Thermal Precision" },
+      { value: "Live", label: "Sensel Portal Visibility" },
+      { value: "100%", label: "Trip Compliance Reports" },
     ],
     capabilities: [
       {
         icon: Thermometer,
-        title: "Multi-Zone Thermal Probes",
-        desc: "Simultaneous monitoring of frozen, chilled, and ambient compartments with live threshold alarms.",
+        title: "Continuous Temperature Monitoring",
+        desc: "Calibrated digital probes continuously track cargo temperatures for pharmaceuticals, vaccines, and perishables.",
       },
       {
-        icon: Zap,
-        title: "Reefer Power & Door Sensor",
-        desc: "Instant alarms when reefer cooling units shut down or cargo doors remain open in transit.",
+        icon: ShieldAlert,
+        title: "Instant Deviation & Excursion Alerts",
+        desc: "Immediate SMS and app alerts when temperatures exceed safe limits due to door openings or cooling failures.",
       },
       {
-        icon: Award,
-        title: "Regulatory Compliance Audit",
-        desc: "Automated temperature trip sheets meeting CDSCO, FDA, and WHO cold chain protocols.",
+        icon: Truck,
+        title: "Portal Tracker & Route Visibility",
+        desc: "Turn-by-turn route tracking, delivery status, and automated trip-wise compliance reports on the Sensel Portal.",
       },
     ],
     pairedHardware: {
-      name: "AST3Rb Ultra-Slim Tracker",
+      name: "AST3Rb Portal Tracker Unit",
       model: "AST3Rb",
-      tagline: "18mm Profile • 2000 mAh Rechargeable • BLE Probe Pair",
+      tagline: "Ultra-Slim 18mm • 2000 mAh Rechargeable • Calibrated Probes",
       href: "/products/ast3rb",
       image: "/solution/AST3Rb.png",
       badge: "Asset-Smart™ Series",
     },
-    solutionHref: "/solutions/rechargeable-asset-tracker",
+    solutionHref: "/industries/cold-chain",
   },
   {
     id: "hazardous-cargo",
@@ -241,45 +243,45 @@ const industriesData: IndustryItem[] = [
   {
     id: "logistics",
     category: "logistics",
-    categoryLabel: "Supply Chain & Freight",
-    title: "Supply Chain, Rail Freight & Containers",
+    categoryLabel: "Logistics & Supply Chain",
+    title: "Logistics & Supply Chain Transport",
     slug: "logistics",
-    badge: "Solar Powered & Intermodal",
-    headline: "Continuous solar energy harvesting, 4G Dual eSIM & zero-maintenance asset visibility.",
-    description: "Non-powered trailers, railway freight wagons, and shipping containers spend months crossing trade corridors without charging access. Sensel’s solar-powered IoT units harvest ambient light continuously, backed by rugged IP67 & IK08 impact ratings and multi-network roaming eSIMs for uninterrupted end-to-end visibility.",
-    image: "/solution/solar-powered-asset-tracker.jpg",
-    fallbackImage: "/solution/solar-powered-asset-tracker.jpg",
+    badge: "Fleet-Smart™ Enterprise Suite",
+    headline: "Fuel intelligence, journey risk management, automated gatepass & ERP sync.",
+    description: "End-to-end telematics for commercial freight and logistics operations. Features high-precision fuel monitoring, Journey Risk Management (JRM), digital gatepass with OTP verification, predictive ETA, driver safety scorecards, and bi-directional SAP integration.",
+    image: "/solution/logistics/fleet-tracking-dashboard.png",
+    fallbackImage: "/solution/logistics/fleet-tracking-dashboard.png",
     stats: [
-      { value: "Infinite", label: "Solar Operational Life" },
-      { value: "90+ Days", label: "Dark Autonomous Reserve" },
-      { value: "IK08", label: "Heavy Impact Resistance" },
+      { value: "99.5%", label: "Fuel Level Precision" },
+      { value: "35%+", label: "Turnaround Time (TAT) Gain" },
+      { value: "100%", label: "Bi-Directional SAP Sync" },
     ],
     capabilities: [
       {
-        icon: Sun,
-        title: "Monocrystalline Solar Panel",
-        desc: "High-efficiency low-ambient energy harvesting keeps the internal 7800 mAh battery perpetually charged.",
+        icon: Fuel,
+        title: "Fuel Monitoring & Anti-Theft",
+        desc: "Millimeter-precision digital capacitive probes with instant alerts for unauthorized fuel siphoning and tank tampering.",
       },
       {
-        icon: Radio,
-        title: "4G LTE Cat 1 + Dual eSIM",
-        desc: "Global multi-carrier fallback ensures connection across remote interstate railway corridors.",
+        icon: QrCode,
+        title: "Digital Gatepass & Consignee Alerts",
+        desc: "Automated gatepasses with OTP customer verification, live vehicle tracking links, and detention minimization.",
       },
       {
-        icon: ShieldCheck,
-        title: "Tamper & Geofence Alerts",
-        desc: "Light sensor and mechanical detachment detection instantly flags container unsealing.",
+        icon: ShieldAlert,
+        title: "Journey Risk Management (JRM)",
+        desc: "Pre-mapped transit corridors identifying accident blackspots, steep descents, blind turns, and authorized rest areas.",
       },
     ],
     pairedHardware: {
-      name: "AST4SLi Solar Asset Tracker",
-      model: "AST4SLi",
-      tagline: "Solar MPPT • IP67 Submersible • 4G Cat 1 • IK08",
-      href: "/products/ast4sli",
-      image: "/solution/AST4SLi.png",
-      badge: "Asset-Smart™ Solar",
+      name: "VTX 10 C Commercial Telematics Unit",
+      model: "VTX 10 C / VTX 10B",
+      tagline: "AIS-140 Compliant • Digital Fuel Port • 2-Way Voice",
+      href: "/products/vtx10c",
+      image: "/solution/VTX10c.png",
+      badge: "Flagship Commercial Telematics",
     },
-    solutionHref: "/solutions/solar-powered-asset-tracker",
+    solutionHref: "/industries/logistics",
   },
   {
     id: "enterprise-fleet",
@@ -339,7 +341,7 @@ const architecturePillars = [
   {
     icon: Database,
     title: "Zero-Data-Loss Offline Memory",
-    desc: "Internal non-volatile flash memory buffers tens of thousands of GPS tracking coordinates and sensor telemetry during deep wilderness cellular blackouts.",
+    desc: "Internal non-volatile flash memory buffers tens of thousands of location coordinates and sensor telemetry during deep wilderness cellular blackouts.",
     tag: "Buffer Assurance",
   },
   {
@@ -676,7 +678,7 @@ export default function IndustriesPage() {
               Why Leading Enterprises Depend on Sensel
             </h2>
             <p className="text-sm sm:text-base text-slate-300">
-              Consumer GPS devices break down in harsh industrial reality. We engineer full-stack IoT systems designed to withstand dust, vibration, high temperatures, and network blackouts.
+              Off-the-shelf consumer devices break down in harsh industrial reality. We engineer full-stack IoT solutions and edge telematics designed to withstand dust, vibration, high temperatures, and network blackouts.
             </p>
           </div>
 
@@ -775,13 +777,13 @@ export default function IndustriesPage() {
                   <td className="p-4">AIS-140 &amp; PESO Aligned</td>
                 </tr>
                 <tr className="hover:bg-white/5 transition-colors">
-                  <td className="p-4 font-bold text-white">Logistics &amp; Rail Freight</td>
-                  <td className="p-4">Unpowered assets across long transit cycles</td>
+                  <td className="p-4 font-bold text-white">Logistics &amp; Supply Chain</td>
+                  <td className="p-4">Fuel theft, JRM risks, gatepass &amp; SAP sync</td>
                   <td className="p-4">
-                    <Link href="/products/ast4sli" className="text-amber-400 font-bold hover:underline">AST4SLi Solar 4G</Link>
+                    <Link href="/products/vtx10c" className="text-primary font-bold hover:underline">VTX 10 C Telematics</Link>
                   </td>
-                  <td className="p-4">Solar MPPT, Tamper Light Sensor</td>
-                  <td className="p-4">IP67 Waterproof &amp; IK08 Impact</td>
+                  <td className="p-4">Fuel Siphon Sensor, JRM, Gatepass, OTP</td>
+                  <td className="p-4">AIS-140 &amp; Dual Cloud Redundancy</td>
                 </tr>
                 <tr className="hover:bg-white/5 transition-colors">
                   <td className="p-4 font-bold text-white">Enterprise Commercial Fleet</td>

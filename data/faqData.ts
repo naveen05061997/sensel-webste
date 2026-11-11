@@ -29,37 +29,30 @@ export type FaqItem = {
 export const faqData: FaqItem[] = [
   // ─── DUMMY FAQ 1 ───────────────────────────────────────────────────────────
   {
-    question: "What types of GPS tracking solutions does SENSEL provide?",
+    question: "What types of Intelligent Telematics & IoT Solutions does SENSEL provide?",
     answer:
-      "SENSEL provides end-to-end GPS tracking and telematics solutions for vehicles, heavy equipment, railway wagons, containers and other non-powered assets. Our portfolio includes wired vehicle trackers, rechargeable asset trackers, solar-powered trackers and work-hour monitors, all connected to our Fleet Smart™ and Asset Smart™ software platforms.",
+      "SENSEL provides end-to-end intelligent telematics, IoT solutions, and fleet intelligence for commercial vehicles, heavy equipment, railway wagons, containers, and non-powered industrial assets. Our portfolio includes wired vehicle telematics units, rechargeable IoT asset monitors, solar-powered tracking hardware, and engine work-hour monitors, all connected to our Fleet Smart™ and Asset Smart™ cloud platforms.\n\nSensel theft loss mitigation ultra low power IoT solution is the only one of its kind deployed at over 13000 banks/NBFCs PAN India.\n\nOur rechargeable asset monitors have one of the lowest power consumption benchmarks in the world.\n\nWe provide one of the industry's most safety-focused telematics solutions enabling movement of hazardous cargo like LPG and petroleum.",
   },
 
   // ─── DUMMY FAQ 2 ───────────────────────────────────────────────────────────
   {
-    question: "Can SENSEL GPS trackers be used for railway wagons and containers?",
+    question: "Can SENSEL IoT tracking solutions be used for railway wagons and containers?",
     answer:
-      "Yes. Our solar-powered and long-life rechargeable trackers are designed specifically for assets that have no external power source, such as railway wagons, ISO containers and trailers. They mount securely on the asset, report location at configurable intervals and continue working through long transit cycles with minimal maintenance.",
+      "Yes. Our solar-powered and long-life rechargeable IoT solutions are designed specifically for assets that have no external power source, such as railway wagons, ISO containers, and trailers. They mount securely on the asset, report location at configurable intervals, and continue working through long transit cycles with zero maintenance.",
   },
 
   // ─── DUMMY FAQ 3 ───────────────────────────────────────────────────────────
   {
-    question: "How does a solar-powered GPS tracker work?",
+    question: "How does a solar-powered IoT tracking solution work?",
     answer:
-      "A solar-powered GPS tracker uses an integrated solar panel to continuously recharge its internal battery during daylight. The device determines its position via GNSS and transmits data over the cellular network to the SENSEL platform. Intelligent power management lets it keep reporting through cloudy days and night-time operation.",
+      "A solar-powered IoT tracking solution uses an integrated monocrystalline solar panel to continuously recharge its internal battery during daylight. The device determines its position via multi-constellation GNSS and transmits data over the cellular network to the SENSEL platform. Intelligent power management lets it keep reporting through cloudy days and night-time transit.",
   },
 
   // ─── DUMMY FAQ 4 ───────────────────────────────────────────────────────────
   {
-    question: "What is the difference between rechargeable and solar-powered GPS trackers?",
+    question: "What is the difference between rechargeable and solar-powered IoT asset trackers?",
     answer:
-      "Rechargeable trackers rely on a high-capacity internal battery that is periodically recharged, making them ideal for compact installations, indoor assets or short to medium deployment cycles. Solar-powered trackers top up their battery automatically from sunlight and are best suited for outdoor assets that operate for months without access to charging, such as wagons and containers.",
-  },
-
-  // ─── DUMMY FAQ 5 ───────────────────────────────────────────────────────────
-  {
-    question: "Can SENSEL track vehicles in real time?",
-    answer:
-      "Yes. Vehicles fitted with SENSEL telematics devices report live location, speed, ignition status and other parameters to the Fleet Smart™ dashboard. Fleet managers can view the live map, receive instant alerts for over-speeding or route deviation, and replay historical trips at any time.",
+      "Rechargeable IoT asset trackers rely on a high-capacity internal battery that is periodically recharged, making them ideal for compact installations, indoor assets, or short-to-medium deployment cycles. Solar-powered IoT solutions replenish their battery automatically from ambient sunlight and are best suited for outdoor assets that operate for months without access to charging, such as railway wagons and shipping containers.",
   },
 
   // ─── DUMMY FAQ 6 ───────────────────────────────────────────────────────────
@@ -78,7 +71,7 @@ export const faqData: FaqItem[] = [
 
   // ─── DUMMY FAQ 8 ───────────────────────────────────────────────────────────
   {
-    question: "Are SENSEL tracking devices suitable for harsh industrial environments?",
+    question: "Are SENSEL telematics and IoT hardware suitable for harsh industrial environments?",
     answer:
       "SENSEL devices are built for demanding conditions found in construction, mining, cement and heavy logistics. They feature rugged, weather-resistant enclosures and are designed to tolerate dust, vibration, moisture and wide temperature ranges commonly encountered on industrial sites.",
   },

@@ -60,10 +60,10 @@ export default function FleetCtaBanner() {
           <p className="mt-6 sm:mt-8 text-xs sm:text-sm text-slate-400">
             Questions? Call us directly:{" "}
             <a
-              href="tel:+918041693607"
+              href="tel:+917676100900"
               className="text-slate-200 hover:text-white font-medium border-b border-dotted border-slate-500 hover:border-white transition-colors ml-1"
             >
-              +91-8041693607
+              +91-7676100900
             </a>
           </p>
         </div>

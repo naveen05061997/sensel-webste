@@ -19,15 +19,17 @@ const solutionsData = {
     title: "Work Hour Monitor",
     heroImage: "/solution/work-hour-meter.png",
     headline: "Track equipment runtime accurately with vibration sensing.",
-    description1: "The Sensel Work Hour Monitor is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data without complex wiring.",
-    description2: "Ideal for construction, mining, and equipment rental businesses, this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.",
+    description1: "The Sensel Work Hour Monitor is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data with zero wiring.",
+    description2: "Ideal for construction, mining, and equipment rental businesses across a wide range of machinery—including diesel generators, excavators, cranes, and forklifts—this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.",
     features: [
       "Automatic Work Hour Tracking (Vibration Detection)",
-      "Location-Linked Updates (GPS every 8 hours)",
+      "Location-Linked Updates (Configurable Reporting Interval)",
       "Long Battery Life (5200mAh up to 6 months)",
       "API & Web Dashboard Integration",
       "Built for Tough Environments (Dust, weather & vibration resistant)",
-      "Wireless Installation / Vibration Based Engine Detection"
+      "Wireless Installation / Vibration Based Engine Detection",
+      "Tamper Detection",
+      "BLE Support"
     ],
     recommended: [
       { name: "AST3Rc with 5200 mAh Capacity", desc: "Automatic work-hour recording with 5200 mAh rechargeable battery.", link: "/products/ast3rc" }
@@ -37,15 +39,17 @@ const solutionsData = {
     title: "Work Hour Monitor",
     heroImage: "/solution/work-hour-meter.png",
     headline: "Track equipment runtime accurately with vibration sensing.",
-    description1: "The Sensel Work Hour Monitor is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data without complex wiring.",
-    description2: "Ideal for construction, mining, and equipment rental businesses, this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.",
+    description1: "The Sensel Work Hour Monitor is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data with zero wiring.",
+    description2: "Ideal for construction, mining, and equipment rental businesses across a wide range of machinery—including diesel generators, excavators, cranes, and forklifts—this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.",
     features: [
       "Automatic Work Hour Tracking (Vibration Detection)",
-      "Location-Linked Updates (GPS every 8 hours)",
+      "Location-Linked Updates (Configurable Reporting Interval)",
       "Long Battery Life (5200mAh up to 6 months)",
       "API & Web Dashboard Integration",
       "Built for Tough Environments (Dust, weather & vibration resistant)",
-      "Wireless Installation / Vibration Based Engine Detection"
+      "Wireless Installation / Vibration Based Engine Detection",
+      "Tamper Detection",
+      "BLE Support"
     ],
     recommended: [
       { name: "AST3Rc with 5200 mAh Capacity", desc: "Automatic work-hour recording with 5200 mAh rechargeable battery.", link: "/products/ast3rc" }
@@ -59,7 +63,7 @@ const solutionsData = {
     description2: "Whether it’s logistics crates, cold chain packaging, or scientific sample transport, our solution ensures every move is recorded — even in remote areas or temporary network outages.",
     features: [
       "Up to 10 Months Battery Life",
-      "Real-time GPS & GLONASS Tracking",
+      "Real-time Telematics & GNSS Positioning",
       "Geofence Entry & Exit Alerts",
       "Magnetic Mounting Options",
       "Tamper Detection Alerts",
@@ -81,12 +85,12 @@ const solutionsData = {
   "solar-powered-asset-tracker": {
     title: "Solar Powered Asset Tracker",
     heroImage: "/solution/solar-powered-asset-tracker.jpg",
-    headline: "Track Anything, Anywhere — With the Power of the Sun.",
-    description1: "Sensel Telematics’ Solar-Powered Tracking Solution offers an innovative and maintenance-free way to track remote and non-powered assets like containers, wagons, trailers, and construction equipment.",
+    headline: "Best for outdoor assets",
+    description1: "Sensel Telematics’ Solar-Powered IoT Solution offers an innovative and maintenance-free way to monitor remote and non-powered assets like containers, wagons, trailers, and construction equipment.",
     description2: "Powered entirely by solar energy, our devices deliver uninterrupted location data, geofencing, and movement alerts, even in the most rugged environments.",
     features: [
       "☀️ Solar Powered, Always-On",
-      "📍 Real-Time GPS Tracking",
+      "📍 Real-Time Edge Intelligence & Telematics",
       "🚚 Ideal for Non-Powered Assets",
       "🛡️ Rugged & Weatherproof",
       "📊 Smart Data Reporting",
@@ -109,7 +113,7 @@ const solutionsData = {
     description1: "Transporting hazardous cargo demands precision, compliance, and utmost safety. Sensel Telematics’ Fleet Smart™ Solution offers an integrated suite of intelligent tools designed to digitally transform how hazardous cargo is monitored, managed, and delivered.",
     description2: "Whether it’s driver performance, vehicle compliance, live tracking, or safety workflows—Fleet Smart is engineered to ensure your fleet runs safer, smarter, and more efficiently.",
     features: [
-      "📍 Real-time GPS tracking with live alerts",
+      "📍 Real-time Vehicle Monitoring with live alerts",
       "⚠️ Journey Risk Management & in-cabin audio warnings",
       "📋 Safe-to-Load (STL) digital workflow automation",
       "👨‍✈️ Advanced driver behavior analysis & digital assistant",
@@ -263,11 +267,19 @@ export default function SolutionDetail({ params }: { params: { slug: string } })
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    Zero Invasive Wiring
+                    Zero Wiring
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
                     IP67 Rugged Enclosure
+                  </span>
+                  <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
+                    Tamper Detection
+                  </span>
+                  <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
+                    <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
+                    BLE Support
                   </span>
                 </div>
 
@@ -395,7 +407,7 @@ export default function SolutionDetail({ params }: { params: { slug: string } })
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    Real-time GPS Tracking
+                    Real-time Telematics &amp; Location Intelligence
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
@@ -919,12 +931,12 @@ export default function SolutionDetail({ params }: { params: { slug: string } })
 
                     {/* Paragraph 1 */}
                     <p className="text-base sm:text-[17px] text-slate-700 leading-relaxed mb-4">
-                      The <strong className="text-slate-900 font-bold">Sensel Work Hour Monitor</strong> is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data <strong className="text-secondary font-semibold">without complex wiring</strong>.
+                      The <strong className="text-slate-900 font-bold">Sensel Work Hour Monitor</strong> is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data with <strong className="text-secondary font-semibold">zero wiring</strong>.
                     </p>
 
                     {/* Paragraph 2 */}
                     <p className="text-sm sm:text-base text-slate-600 leading-relaxed mb-6">
-                      Ideal for <span className="font-semibold text-slate-800">construction, mining, and equipment rental businesses</span>, this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.
+                      Ideal for <span className="font-semibold text-slate-800">construction, mining, and equipment rental businesses</span> across various types of machinery—including <span className="font-semibold text-slate-800">diesel generators, excavators, cranes, and forklifts</span>—this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.
                     </p>
 
                     {/* 3 Core Value Metric Cards */}
@@ -1051,7 +1063,7 @@ export default function SolutionDetail({ params }: { params: { slug: string } })
 
                     {/* Description Paragraph */}
                     <p className="text-base sm:text-[17px] text-slate-700 leading-relaxed mb-6">
-                      Sensel Telematics’ <strong className="text-slate-900 font-bold">Solar-Powered Tracking Solution</strong> offers an innovative and maintenance-free way to track remote and non-powered assets like <span className="font-semibold text-slate-800">containers, wagons, trailers, and construction equipment</span>. Powered entirely by solar energy, our devices deliver uninterrupted location data, geofencing, and movement alerts, even in the most rugged environments.
+                      Sensel Telematics’ <strong className="text-slate-900 font-bold">Solar-Powered IoT Solution</strong> offers an innovative and maintenance-free way to monitor remote and non-powered assets like <span className="font-semibold text-slate-800">containers, wagons, trailers, and construction equipment</span>. Powered entirely by solar energy, our devices deliver uninterrupted location data, geofencing, and movement alerts, even in the most rugged environments.
                     </p>
 
                     {/* 4 Core Value Metric Cards: 100% solar-powered | IP67-rated | Long battery life | No wiring required */}

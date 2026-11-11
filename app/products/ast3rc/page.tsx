@@ -214,7 +214,7 @@ export default function Ast3rcProductPage() {
                   AST3Rc <span className="text-primary font-medium text-lg sm:text-xl lg:text-2xl block sm:inline sm:ml-2">(5200 mAh)</span>
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-300 font-medium mt-1.5 leading-normal">
-                  ASSET-SMART AST3R (a, c) — GPS Tracking Solution for Non-Powered Equipment &amp; Machinery
+                  ASSET-SMART AST3R (a, c) — Edge Intelligence &amp; Work-Hour Monitoring Solution for Heavy Equipment
                 </p>
               </div>
 
@@ -311,7 +311,7 @@ export default function Ast3rcProductPage() {
                     <div className="relative w-full max-w-[170px] sm:max-w-[190px] aspect-[4/3]">
                       <Image
                         src="/solution/AST3Rc.png"
-                        alt="Sensel ASSET-SMART AST3Rc Hardware Tracker"
+                        alt="Sensel ASSET-SMART AST3Rc Edge Telematics Unit"
                         fill
                         priority
                         className="object-contain drop-shadow-2xl transition-transform duration-500 group-hover:scale-105"

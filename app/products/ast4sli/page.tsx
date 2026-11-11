@@ -50,7 +50,7 @@ export default function Ast4sliProductPage() {
     },
     {
       icon: MapPin,
-      title: "Real-Time GPS Tracking",
+      title: "Real-Time Location & Fleet Intelligence",
       points: [
         "Monitor live location and movement status of non-powered assets from anywhere.",
         "Integrated with Sensel's SmartFleet platform for intelligent enterprise visibility."
@@ -277,10 +277,6 @@ export default function Ast4sliProductPage() {
                   <ShieldCheck className="h-3 w-3" />
                   IP67 • 4G Cat 1 • IK08
                 </span>
-                <span className="inline-flex items-center gap-1 rounded-full border border-sky-500/30 bg-sky-500/10 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-semibold text-sky-300">
-                  <Award className="h-3 w-3 text-sky-400" />
-                  Frost &amp; Sullivan Award Winner
-                </span>
               </div>
 
               {/* Title & Headline */}
@@ -289,13 +285,13 @@ export default function Ast4sliProductPage() {
                   AST4SLi <span className="text-amber-400 font-medium text-lg sm:text-xl lg:text-2xl block sm:inline sm:ml-2">(Solar 4G LTE)</span>
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-300 font-medium mt-1.5 leading-normal">
-                  ASSET-SMART AST4SLi — 4G (Dual eSIM) Solar-Powered GPS Tracking Solution for Non-Powered Equipment
+                  ASSET-SMART AST4SLi — 4G (Dual eSIM) Solar-Powered IoT Solution for Non-Powered Equipment
                 </p>
               </div>
 
               {/* Description */}
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl font-normal">
-                Sensel&apos;s <strong>AST4SLi</strong> is an industrial-grade, maintenance-free IoT tracker powered entirely by high-efficiency solar energy. Built for rail wagons, shipping containers, trailers, and heavy plant equipment, it integrates <strong>4G LTE Cat 1 connectivity with optional Dual M2M eSIM</strong>, rugged <strong>IP67 &amp; IK08 impact protection</strong>, BLE 5.0, and an internal <strong>6000 mAh (up to 7800 mAh)</strong> battery delivering <strong>90+ days of backup without sunlight</strong>.
+                Sensel&apos;s <strong>AST4SLi</strong> is an industrial-grade, maintenance-free IoT tracker powered entirely by high-efficiency solar energy. Built for rail wagons, shipping containers, trailers, and heavy plant equipment, it integrates <strong>4G LTE Cat 1 connectivity with optional Dual M2M eSIM</strong>, rugged <strong>IP67 &amp; IK08 impact protection</strong>, BLE 5.0, and an internal <strong>5200 mAh (up to 7800 mAh)</strong> battery delivering <strong>90+ days of backup without sunlight</strong>.
               </p>
 
               {/* Highlights Chips */}
@@ -310,7 +306,7 @@ export default function Ast4sliProductPage() {
                 </div>
                 <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
                   <BatteryCharging className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
-                  <span className="truncate">6000–7800 mAh (90+ Days)</span>
+                  <span className="truncate">5200–7800 mAh (90+ Days)</span>
                 </div>
                 <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
                   <Shield className="h-3.5 w-3.5 text-blue-400 shrink-0" />
@@ -386,7 +382,7 @@ export default function Ast4sliProductPage() {
                     <div className="relative w-full max-w-[160px] sm:max-w-[180px] aspect-[3/4]">
                       <Image
                         src="/solution/AST4SLi.png"
-                        alt="Sensel ASSET-SMART AST4SLi Solar Powered Hardware Tracker"
+                        alt="Sensel ASSET-SMART AST4SLi Solar-Powered IoT Telematics Unit"
                         fill
                         priority
                         className="object-contain drop-shadow-2xl transition-transform duration-500 group-hover:scale-105"
@@ -409,7 +405,7 @@ export default function Ast4sliProductPage() {
                     </div>
                     <div className="bg-white/5 rounded-lg p-2 border border-white/10">
                       <p className="text-slate-400 text-[10px] mb-0.5 leading-none">Dark Reserve</p>
-                      <p className="text-white font-bold text-xs sm:text-sm">6000–7800 mAh</p>
+                      <p className="text-white font-bold text-xs sm:text-sm">5200–7800 mAh</p>
                       <p className="text-slate-300 text-[10px] mt-0.5 leading-none">90+ Days without sun</p>
                     </div>
                   </div>
@@ -594,7 +590,7 @@ export default function Ast4sliProductPage() {
             })}
           </div>
 
-          {/* Software Suite & Frost Sullivan Ribbon */}
+          {/* Software Suite & Leadership Ribbon */}
           <div className="mt-12 max-w-6xl mx-auto bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 rounded-2xl p-6 sm:p-8 text-white border border-slate-700 shadow-xl flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="flex items-center gap-4">
               <div className="w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-400/30 flex items-center justify-center text-amber-400 shrink-0">
@@ -605,7 +601,7 @@ export default function Ast4sliProductPage() {
                   Industry Best Software Suite &amp; Technology Leadership
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-300 mt-0.5">
-                  Winner of India Connected Vehicles &amp; Telematics Enabling Technology Leadership Award from <strong>Frost &amp; Sullivan</strong>.
+                  Comprehensive Fleet &amp; Asset Management with proven performance and reliability.
                 </p>
               </div>
             </div>

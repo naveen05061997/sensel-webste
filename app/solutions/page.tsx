@@ -19,7 +19,7 @@ const solutions = [
     category: "SOLAR SOLUTION",
     title: "Solar Powered Asset Tracker",
     description:
-      "Solar-Powered Tracking Solution offers an innovative and maintenance-free way to track remote and non-powered assets like containers, wagons, trailers…",
+      "Solar-Powered IoT Solution offers an innovative and maintenance-free way to monitor remote and non-powered assets like containers, wagons, trailers…",
     image: "/solution/solar-powered-asset-tracker.jpg",
     href: "/solutions/solar-powered-asset-tracker",
     maxDescWidth: "max-w-md",
@@ -29,7 +29,7 @@ const solutions = [
     category: "FLEET SOLUTION",
     title: "Rechargeable Asset Tracker",
     description:
-      "Rechargeable Asset Trackers are compact, intelligent, and ultra-efficient GPS-based devices designed to monitor high-value, mobile…",
+      "Rechargeable Asset Trackers are compact, intelligent, and ultra-efficient IoT solutions designed to monitor high-value, mobile…",
     image: "/solution/rechargeable-asset-tracker.jpg",
     href: "/solutions/rechargeable-asset-tracker",
     maxDescWidth: "max-w-xl",

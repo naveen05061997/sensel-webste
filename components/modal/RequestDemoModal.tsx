@@ -33,7 +33,7 @@ const SOLUTIONS = [
     id: "rechargeable",
     title: "Rechargeable Asset Tracker",
     icon: BatteryCharging,
-    desc: "High-endurance battery GPS tracking",
+    desc: "High-endurance battery IoT telematics",
   },
   {
     id: "work-hour-meter",
@@ -58,6 +58,12 @@ const SOLUTIONS = [
     title: "Fleet / Vehicle Tracking",
     icon: Truck,
     desc: "Commercial fleet route, fuel & trip intelligence",
+  },
+  {
+    id: "safe-drv",
+    title: "SAFE-DRV Breath Analyzer",
+    icon: ShieldAlert,
+    desc: "Smart alcohol breath analyzer & biometric driver safety",
   },
   {
     id: "other",

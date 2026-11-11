@@ -21,12 +21,13 @@ import {
   ArrowUpRight,
   Database,
   Award,
-  Maximize2
+  Maximize2,
+  Camera
 } from "lucide-react";
 
 export const metadata = {
-  title: "Enterprise IoT Products & Platforms | Sensel Telematics",
-  description: "Browse Sensel's rugged IoT hardware trackers (AST3Rc, AST3Rb, AST4SLi, VTX 10 C) and intelligent cloud software platforms (Fleet Smart, Asset Smart).",
+  title: "Enterprise IoT & Safety Products | Sensel Telematics",
+  description: "Browse Sensel's rugged IoT hardware trackers (SAFE-DRV, AST3Rc, AST3Rb, AST4SLi, VTX 10 C) and intelligent cloud software platforms (Fleet Smart, Asset Smart).",
 };
 
 const hardwareProducts = [
@@ -58,7 +59,7 @@ const hardwareProducts = [
     badge: "Asset-Smart™ Series",
     image: "/solution/AST3Rb.png",
     dimensions: "78 × 60 × 18 mm • 100 g",
-    description: "Compact 18mm ultra-slim GPS tracker with 2000 mAh rechargeable battery delivering 10+ months runtime, geofence motion alerts, and zero-wire deployment.",
+    description: "Compact 18mm ultra-slim IoT asset tracker with 2000 mAh rechargeable battery delivering 10+ months runtime, geofence motion alerts, and zero-wire deployment.",
     datasheetUrl: "/solution/AST3Rb.pdf",
     highlights: [
       { icon: BatteryCharging, text: "2000 mAh (10+ Months Life)" },
@@ -106,6 +107,25 @@ const hardwareProducts = [
     ],
     primarySpec: "Multi-Sensor Telematics"
   },
+  {
+    title: "SAFE-DRV Smart Breath Analyzer",
+    model: "SAFE-DRV",
+    slug: "safe-drv",
+    tagline: "Biometric Alcohol Breath Analyzer",
+    category: "Fleet Safety & Driver Compliance",
+    badge: "Driver-Safety™ Biometric",
+    image: "/products/safedrv/safe-drv-device.png",
+    dimensions: "Pocket-Sized • USB-C Bus Powered",
+    description: "Tamper-proof, self-administered smart breath alcohol analyzer paired with AI-driven face biometric verification, anti-tamper optical blink tracking, and enterprise cloud auditing.",
+    datasheetUrl: "/products/safe-drv",
+    highlights: [
+      { icon: Camera, text: "AI Face Biometric Verification" },
+      { icon: ShieldCheck, text: "Anti-Tamper Optical Blink Sync" },
+      { icon: Zap, text: "USB-C Direct Smartphone Synergy" },
+      { icon: Activity, text: "Real-Time Cloud Violation Alerts" }
+    ],
+    primarySpec: "AI Face Biometric Verification"
+  },
 ];
 
 const softwareProducts = [
@@ -116,7 +136,7 @@ const softwareProducts = [
     tagline: "Real-Time Fleet Intelligence & Regulatory Compliance",
     description: "Comprehensive web and mobile telematics platform engineered for commercial vehicle fleets, hazardous goods carriers, and logistics operations. Gain real-time location visibility, monitor fuel usage, enforce driver safety compliance, and receive instant emergency alerts.",
     capabilities: [
-      "10-Second High-Frequency Live GPS Tracking",
+      "10-Second High-Frequency Fleet Telematics",
       "Panic / SOS Emergency Dispatch & Route Geofencing",
       "Analog & Digital Fuel Sensor Analytics & Theft Alerts",
       "Automated Distance, Idling & Halts Reporting",
@@ -131,7 +151,7 @@ const softwareProducts = [
     slug: "asset-smart",
     badge: "Remote Equipment Management",
     tagline: "Autonomous Non-Powered & Solar Asset Tracking",
-    description: "Unified cloud management platform purpose-built for wire-free battery-operated and solar-powered tracking devices. Remotely track operating hours for construction machinery, monitor logistics containers across trade corridors, and safeguard non-powered high-value assets.",
+    description: "Unified cloud management platform purpose-built for wire-free battery-operated and solar-powered IoT hardware. Remotely track operating hours for construction machinery, monitor logistics containers across trade corridors, and safeguard non-powered high-value assets.",
     capabilities: [
       "Vibration-Based Engine Runtime & Utilization Logs",
       "Polygonal Geofence In/Out Entry & Exit Alerts",
@@ -287,7 +307,7 @@ export default function ProductsPage() {
               Enterprise IoT &amp; Telematics Hardware
             </h2>
             <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-              Field-proven, wire-free and vehicle-powered GPS telematics units engineered for India&apos;s harshest operating conditions—featuring AIS compliance, IP67 ruggedization, multi-sensor interfaces, and extended autonomous battery runtimes.
+              Field-proven, wire-free and vehicle-powered intelligent telematics units engineered for India&apos;s harshest operating conditions—featuring AIS compliance, IP67 ruggedization, multi-sensor interfaces, and extended autonomous battery runtimes.
             </p>
           </div>
 

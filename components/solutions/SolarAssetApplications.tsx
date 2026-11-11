@@ -53,7 +53,7 @@ export default function SolarAssetApplications() {
 
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
             <strong className="text-slate-900 font-bold">
-              Sensel Telematics’ Solar-Powered Container Tracking Solution
+              Sensel Telematics’ Solar-Powered Container IoT Solution
             </strong>{" "}
             provides a reliable, maintenance-free way to monitor your containers — no wiring, no charging, just real-time updates powered by the sun.
           </p>
@@ -93,7 +93,7 @@ export default function SolarAssetApplications() {
 
           <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
             <strong className="text-slate-900 font-bold">
-              Sensel’s Solar Wagon Tracking Solution
+              Sensel’s Solar Wagon Monitoring Solution
             </strong>{" "}
             offers a rugged, power-independent tracking system that ensures 24/7 monitoring of wagons — from dispatch to delivery.
           </p>

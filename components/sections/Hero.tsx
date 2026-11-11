@@ -7,7 +7,7 @@ import { useDemoModal } from "@/context/DemoModalContext";
 export default function Hero() {
   const { openDemoModal } = useDemoModal();
   return (
-    <section className="relative overflow-hidden h-screen min-h-[640px] flex items-center justify-center">
+    <section className="relative overflow-hidden min-h-[100dvh] lg:h-screen lg:min-h-[640px] flex items-center justify-center py-20 lg:py-0">
       
       {/* ── Video Background ── */}
       <video

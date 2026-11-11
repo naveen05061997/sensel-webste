@@ -213,13 +213,13 @@ export default function Ast3rbProductPage() {
                   AST3Rb <span className="text-primary font-medium text-lg sm:text-xl lg:text-2xl block sm:inline sm:ml-2">(2000 mAh)</span>
                 </h1>
                 <p className="text-xs sm:text-sm text-slate-300 font-medium mt-1.5 leading-normal">
-                  ASSET-SMART AST3Rb — GPS Tracking Solution for Non-Powered &amp; Mobile Assets
+                  ASSET-SMART AST3Rb — Intelligent IoT Solution for Non-Powered &amp; Mobile Assets
                 </p>
               </div>
 
               {/* Description */}
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl font-normal">
-                Sensel’s <strong>AST3Rb</strong> is a compact, ultra-slim, wire-free IoT location tracking device designed to monitor non-powered high-value assets, logistics containers, and cargo transit. Engineered with an internal <strong>2000 mAh rechargeable lithium battery</strong>, the device runs for <strong>10+ months on a single charge</strong> with 2,000+ location updates, advanced tamper detection, and adaptive power management.
+                Sensel’s <strong>AST3Rb</strong> is a compact, ultra-slim, wire-free IoT asset monitoring solution designed to track non-powered high-value assets, logistics containers, and cargo transit. Engineered with an internal <strong>2000 mAh rechargeable lithium battery</strong>, the device runs for <strong>10+ months on a single charge</strong> with 2,000+ location updates, advanced tamper detection, and adaptive power management.
               </p>
 
               {/* Highlights Chips */}
@@ -310,7 +310,7 @@ export default function Ast3rbProductPage() {
                     <div className="relative w-full max-w-[170px] sm:max-w-[190px] aspect-[4/3]">
                       <Image
                         src="/solution/AST3Rb.png"
-                        alt="Sensel ASSET-SMART AST3Rb Hardware Tracker"
+                        alt="Sensel ASSET-SMART AST3Rb IoT Asset Monitoring Unit"
                         fill
                         priority
                         className="object-contain drop-shadow-2xl transition-transform duration-500 group-hover:scale-105"

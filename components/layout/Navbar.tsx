@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import {
   Menu, X, ChevronDown,
   Clock, Truck, Sun, ShieldAlert, Factory,
-  Cpu, Layers, HardHat, Snowflake, ArrowRight,
+  Cpu, Layers, HardHat, Snowflake, ArrowRight, ShieldCheck,
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
 
@@ -56,6 +56,7 @@ export default function Navbar() {
     { title: "AST3Rb",        href: "/products/ast3rb",        desc: "Compact geofence tracker (10 months).",     type: "hardware", icon: <Cpu    className="h-4 w-4" /> },
     { title: "AST4SLi",       href: "/products/ast4sli",       desc: "Solar-powered 4G asset tracker.",           type: "hardware", icon: <Sun    className="h-4 w-4" /> },
     { title: "VTX 10 C",      href: "/products/vtx10c",        desc: "Hazardous cargo telematics unit.",          type: "hardware", icon: <ShieldAlert className="h-4 w-4" /> },
+    { title: "SAFE-DRV",      href: "/products/safe-drv",      desc: "Smart breath analyzer & biometric safety.", type: "hardware", icon: <ShieldCheck className="h-4 w-4" /> },
   ];
 
   const industries = [

@@ -50,6 +50,9 @@
 }
 
 @layer base {
+  html, body {
+    overflow-x: clip;
+  }
   * {
     @apply border-border;
   }

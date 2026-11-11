@@ -99,7 +99,7 @@ export default function RechargeableAssetKeyFeatures() {
               <div className="relative w-full h-full">
                 <Image
                   src="/solution/AST3Rc.png"
-                  alt="Sensel AST3Rc Rechargeable Asset Tracker"
+                  alt="Sensel AST3Rc Rechargeable IoT Asset Monitoring Unit"
                   fill
                   className="object-contain"
                   sizes="(max-width: 768px) 90vw, (max-width: 1200px) 33vw, 430px"

@@ -7,6 +7,8 @@ import {
   LayoutDashboard, 
   ShieldCheck, 
   Radio, 
+  ShieldAlert,
+  Bluetooth,
   CheckCircle2 
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
@@ -51,12 +53,12 @@ const keyFeatures: FeatureCard[] = [
     iconBg: "bg-sky-500/10 border-sky-300/60",
     iconColor: "text-sky-600",
     accentBar: "from-sky-500 to-blue-600",
-    badge: "GPS Telematics",
+    badge: "Intelligent Telematics",
     title: "Location-Linked Updates",
     bullet1: {
       prefix: "Sends operational data along with ",
       bold: "GPS Coordinates",
-      suffix: " every 8 hours.",
+      suffix: " at configurable intervals based on client requirements.",
     },
     bullet2: {
       suffix: "Visibility into both usage and location, even in remote job sites.",
@@ -125,6 +127,38 @@ const keyFeatures: FeatureCard[] = [
       bold: "ON/OFF detection.",
     },
   },
+  {
+    icon: ShieldAlert,
+    iconBg: "bg-rose-500/10 border-rose-300/60",
+    iconColor: "text-rose-600",
+    accentBar: "from-rose-500 to-red-600",
+    badge: "Security Alert",
+    title: "Tamper Detection",
+    bullet1: {
+      prefix: "Triggers instant alerts upon ",
+      bold: "Unauthorized Removal",
+      suffix: " or device tampering.",
+    },
+    bullet2: {
+      suffix: "Protects machinery and tracking hardware against theft and interference.",
+    },
+  },
+  {
+    icon: Bluetooth,
+    iconBg: "bg-cyan-500/10 border-cyan-300/60",
+    iconColor: "text-cyan-600",
+    accentBar: "from-cyan-500 to-blue-500",
+    badge: "BLE Connectivity",
+    title: "BLE Support",
+    bullet1: {
+      prefix: "Built-in ",
+      bold: "Bluetooth Low Energy (BLE)",
+      suffix: " for wireless sensor and mobile app pairing.",
+    },
+    bullet2: {
+      suffix: "Enables seamless on-site diagnostics, configuration, and local data access.",
+    },
+  },
 ];
 
 export default function KeyFeaturesGrid() {
@@ -135,7 +169,7 @@ export default function KeyFeaturesGrid() {
         return (
           <div
             key={`${card.title}-${idx}`}
-            className="group relative rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-slate-300 hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between overflow-hidden"
+            className="group relative rounded-2xl bg-white border border-slate-200/90 p-5 sm:p-6 shadow-sm hover:shadow-xl hover:border-slate-300 hover:-translate-y-1 transition-all duration-300 flex flex-col overflow-hidden"
           >
             {/* Top Accent Gradient Bar on Hover */}
             <div className={`absolute top-0 left-0 right-0 h-1 bg-gradient-to-r ${card.accentBar} opacity-0 group-hover:opacity-100 transition-opacity duration-300`} />

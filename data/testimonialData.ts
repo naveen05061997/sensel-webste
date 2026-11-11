@@ -57,63 +57,13 @@ export const testimonialData: Testimonial[] = [
     rating: 4.5,
   },
 
-  // ─── DUMMY TESTIMONIAL 1 — Logistics / Fleet Management ────────────────────
+  // ─── Real Customer Review — Nokia ───────────────────────────────────────────
   {
     review:
-      "SENSEL's tracking solution has significantly improved visibility across our fleet. Real-time location and status updates have helped our control room respond faster and reduced the number of calls to drivers.",
-    name: "Customer Name",
-    designation: "Fleet Operations Manager",
-    company: "ABC Logistics Pvt. Ltd.",
-    rating: 5,
-  },
-
-  // ─── DUMMY TESTIMONIAL 2 — Mining ──────────────────────────────────────────
-  {
-    review:
-      "Geofencing around our pits, crushers and weighbridges now records trips automatically. Our team spends far less time compiling trip sheets manually, and contractor reconciliation has become much more straightforward.",
-    name: "Customer Name",
-    designation: "Head of Mine Operations",
-    company: "XYZ Minerals Ltd.",
-    rating: 5,
-  },
-
-  // ─── DUMMY TESTIMONIAL 3 — Cement ──────────────────────────────────────────
-  {
-    review:
-      "Managing high-volume material movement between the quarry and the plant used to depend on manual entries. With SENSEL, we have reliable trip data and better visibility of turnaround times across our internal logistics.",
-    name: "Customer Name",
-    designation: "Logistics Head",
-    company: "PQR Cement Industries",
-    rating: 5,
-  },
-
-  // ─── DUMMY TESTIMONIAL 4 — Railway / Wagon Tracking ────────────────────────
-  {
-    review:
-      "The solar-powered trackers have worked well on our wagons, which have no external power source. We can now see where our rolling stock is and plan utilisation with considerably more confidence.",
-    name: "Customer Name",
-    designation: "Rake Operations Manager",
-    company: "ABC Rail Logistics",
-    rating: 5,
-  },
-
-  // ─── DUMMY TESTIMONIAL 5 — Cold Chain ──────────────────────────────────────
-  {
-    review:
-      "Having temperature readings alongside live location in one dashboard has made monitoring our reefer fleet much easier. Threshold alerts help our team act quickly when a consignment needs attention.",
-    name: "Customer Name",
-    designation: "Cold Chain Operations Lead",
-    company: "XYZ Cold Logistics",
-    rating: 5,
-  },
-
-  // ─── DUMMY TESTIMONIAL 6 — Industrial / Hazardous Cargo ────────────────────
-  {
-    review:
-      "For hazardous cargo, route compliance is critical. SENSEL's route monitoring and unauthorised-stop alerts give our safety team the oversight they need, along with detailed trip records for audits.",
-    name: "Customer Name",
-    designation: "HSE & Transport Manager",
-    company: "PQR Chemicals Ltd.",
+      "Associated with Sensel Telematics since 2017, their reliable vehicle tracking solutions and exceptional technical support have played a key role in helping Nokia achieve its operational goals. We truly value the team's responsiveness and look forward to continuing our long-standing partnership.",
+    name: "Rajesh Saini",
+    designation: "",
+    company: "Nokia",
     rating: 5,
   },
 ];

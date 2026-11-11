@@ -52,11 +52,11 @@ export default function Navbar() {
   const products = [
     { title: "Fleet Smart™",  href: "/products/fleet-smart",  desc: "Intelligent fleet management software.",    type: "software", icon: <Layers className="h-4 w-4" /> },
     { title: "Asset Smart™",  href: "/products/asset-smart",  desc: "Comprehensive asset tracking platform.",    type: "software", icon: <Layers className="h-4 w-4" /> },
+    { title: "SAFE-DRV",      href: "/products/safe-drv",      desc: "Smart breath analyzer & biometric safety.", type: "software", icon: <ShieldCheck className="h-4 w-4" /> },
     { title: "AST3Rc",        href: "/products/ast3rc",        desc: "5200 mAh vibration-based tracker.",         type: "hardware", icon: <Cpu    className="h-4 w-4" /> },
     { title: "AST3Rb",        href: "/products/ast3rb",        desc: "Compact geofence tracker (10 months).",     type: "hardware", icon: <Cpu    className="h-4 w-4" /> },
     { title: "AST4SLi",       href: "/products/ast4sli",       desc: "Solar-powered 4G asset tracker.",           type: "hardware", icon: <Sun    className="h-4 w-4" /> },
     { title: "VTX 10 C",      href: "/products/vtx10c",        desc: "Hazardous cargo telematics unit.",          type: "hardware", icon: <ShieldAlert className="h-4 w-4" /> },
-    { title: "SAFE-DRV",      href: "/products/safe-drv",      desc: "Smart breath analyzer & biometric safety.", type: "hardware", icon: <ShieldCheck className="h-4 w-4" /> },
   ];
 
   const industries = [
@@ -206,7 +206,7 @@ export default function Navbar() {
                 <div className="bg-[rgba(14,16,20,0.97)] backdrop-blur-xl border border-white/10 shadow-[0_24px_48px_rgba(0,0,0,0.4)] rounded-2xl p-6 grid grid-cols-2 gap-8">
 
                   <div>
-                    <h3 className="text-[10px] font-bold uppercase tracking-[0.22em] text-white/30 mb-5">Software</h3>
+                    <h3 className="text-[10px] font-bold uppercase tracking-[0.22em] text-white/30 mb-5">Software &amp; Safety</h3>
                     <div className="space-y-4">
                       {products.filter(p => p.type === "software").map((item, i) => (
                         <Link

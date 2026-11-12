@@ -74,7 +74,7 @@ export default function SafeDrvProductPage() {
     {
       part: "Air Inlet Nozzle",
       position: "Top Inhalation Port",
-      desc: "Ergonomic, detachable sampling nozzle designed for direct, unobstructed breath alcohol sampling without ambient air dispersion.",
+      desc: "Option to add a replaceable extended paper nozzle for hygiene if the device is to be used by multiple users.",
     },
     {
       part: "Power Diagnostic LED",
@@ -94,7 +94,7 @@ export default function SafeDrvProductPage() {
     {
       part: "Calibrated Air Outlet",
       position: "Bottom Exhaust Vents",
-      desc: "Precision vent channels maintaining consistent pneumatic resistance and exhalation pressure across every 4–6 second sample.",
+      desc: "Precision vent channels maintaining steady exhalation airflow across every 4–6 second sample.",
     },
   ];
 
@@ -173,9 +173,8 @@ export default function SafeDrvProductPage() {
       items: [
         { label: "Sensor Technology", value: "Advanced electro-chemical fuel cell sensor with high ethanol selectivity" },
         { label: "Sampling Duration", value: "4 to 6 seconds continuous steady breath exhalation" },
-        { label: "Flow Rate Detection", value: "Pneumatic pressure sensor confirming genuine pulmonary lung air" },
         { label: "Status Indicators", value: "Dual LED (Red Power LED + Blue Optical Encoder LED)" },
-        { label: "Testing Mode", value: "Direct breath test via ergonomic hygienic air nozzle" },
+        { label: "Testing Mode", value: "Option to add a replaceable extended paper nozzle for hygiene if the device is to be used by multiple users." },
       ]
     },
     {
@@ -257,7 +256,7 @@ export default function SafeDrvProductPage() {
               <div className="flex flex-wrap items-center gap-2">
                 <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/40 bg-amber-500/10 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-bold text-amber-300 tracking-wide uppercase">
                   <ShieldCheck className="h-3 w-3" />
-                  Driver-Safety™ Biometric
+                  Sensel™ SAFE-DRV
                 </span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-sky-500/30 bg-sky-500/10 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-semibold text-sky-300">
                   <Camera className="h-3 w-3" />
@@ -269,13 +268,13 @@ export default function SafeDrvProductPage() {
                 </span>
               </div>
 
-              {/* Title & Headline */}
+              {/* Title & Headline (Size reduced by ~30%) */}
               <div>
-                <h1 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-white leading-tight">
-                  SAFE-DRV <span className="text-amber-400 font-medium text-lg sm:text-xl lg:text-2xl block sm:inline sm:ml-2">(Smart Breath Analyzer)</span>
+                <h1 className="text-lg sm:text-xl lg:text-2xl font-extrabold text-white leading-snug">
+                  <span className="text-amber-400">SELF ADMINISTRABLE</span> Smart Alcohol Breath Analyzer for Safer Fleet Operations
                 </h1>
-                <p className="text-xs sm:text-sm text-slate-300 font-medium mt-1.5 leading-normal">
-                  Smart Alcohol Breath Analyzer for Safer Fleet Operations • Eliminate Drunken Driving
+                <p className="text-xs sm:text-sm font-semibold text-slate-200 mt-1.5 tracking-normal">
+                  Ultra Compact Self Administrable Alcohol Breath Analysis in Seconds
                 </p>
               </div>
 
@@ -284,33 +283,21 @@ export default function SafeDrvProductPage() {
                 Sensel&apos;s <strong>SAFE-DRV</strong> is a breakthrough driver safety ecosystem combining an ultra-compact USB-C breathalyzer with <strong>AI biometric face verification</strong> and an enterprise cloud dashboard. Drivers self-administer breath tests in seconds inside the cabin while smartphone computer vision verifies identity, detects optical LED blinks, and streams encrypted video proof to fleet managers in real time.
               </p>
 
-              {/* Highlights Chips */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 pt-1 max-w-3xl">
-                <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
-                  <Camera className="h-3.5 w-3.5 text-sky-400 shrink-0" />
-                  <span className="truncate">AI Face Matching</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
-                  <Zap className="h-3.5 w-3.5 text-amber-400 shrink-0" />
-                  <span className="truncate">USB-C Bus Powered</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
-                  <Eye className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
-                  <span className="truncate">Anti-Tamper Blink Sync</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
-                  <Video className="h-3.5 w-3.5 text-purple-400 shrink-0" />
-                  <span className="truncate">Session Video Proof</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
-                  <Activity className="h-3.5 w-3.5 text-red-400 shrink-0" />
-                  <span className="truncate">Real-Time Violation Alerts</span>
-                </div>
-                <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
-                  <Building2 className="h-3.5 w-3.5 text-blue-400 shrink-0" />
-                  <span className="truncate">Multi-Division Portal</span>
-                </div>
-              </div>
+              {/* Key Highlights Bullet Points Above Request Demo */}
+              <ul className="space-y-2 pt-1 pb-1">
+                {[
+                  "Biometrics : Face Identification",
+                  "Cheat Proof",
+                  "Enterprise Cloud Dashboard",
+                ].map((item, idx) => (
+                  <li key={idx} className="flex items-center gap-2.5 text-xs sm:text-sm text-slate-200">
+                    <span className="w-4 h-4 rounded-full bg-amber-500/20 text-amber-400 flex items-center justify-center shrink-0">
+                      <Check className="w-2.5 h-2.5 stroke-[3]" />
+                    </span>
+                    <span className="font-medium text-slate-100">{item}</span>
+                  </li>
+                ))}
+              </ul>
 
               {/* Action Buttons */}
               <div className="flex flex-wrap items-center gap-3 pt-1.5 sm:pt-2">
@@ -435,7 +422,7 @@ export default function SafeDrvProductPage() {
               Four-Tier Protection Architecture
             </span>
             <h2 className="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-              How SAFE-DRV Protects Fleets &amp; Eliminates Fraud
+              How SAFE-DRV Protects Fleets
             </h2>
             <p className="text-xs sm:text-sm text-slate-300 max-w-2xl mx-auto leading-relaxed">
               Engineered to replace vulnerable manual breath-checks with 100% automated, tamper-proof biometric verification.
@@ -468,11 +455,6 @@ export default function SafeDrvProductPage() {
                       {pillar.desc}
                     </p>
                   </div>
-
-                  <div className="pt-6 mt-6 border-t border-white/10 flex items-center text-xs font-bold text-amber-400 group-hover:translate-x-1 transition-transform">
-                    <span>Explore Protection Mechanism</span>
-                    <ArrowRight className="w-3.5 h-3.5 ml-1.5" />
-                  </div>
                 </div>
               );
             })}
@@ -490,14 +472,14 @@ export default function SafeDrvProductPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
             
             {/* Left: Device Callout Diagram */}
-            <div className="lg:col-span-6">
-              <div className="relative aspect-[4/3] w-full rounded-3xl overflow-hidden border border-slate-200 bg-slate-50 p-6 flex items-center justify-center shadow-lg group">
+            <div className="lg:col-span-6 flex items-center justify-center">
+              <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xl hover:shadow-2xl transition-all duration-300 group">
                 <Image
                   src="/products/safedrv/safe-drv-hardware-specs.png"
                   alt="Sensel SAFE-DRV Hardware Anatomy Callouts and Connector Specs"
                   fill
                   unoptimized
-                  className="object-contain group-hover:scale-105 transition-transform duration-500"
+                  className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
                   sizes="(max-width: 1024px) 100vw, 600px"
                 />
               </div>
@@ -564,15 +546,15 @@ export default function SafeDrvProductPage() {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
             
             {/* App UI Visual Showcase */}
-            <div className="lg:col-span-5 flex justify-center">
-              <div className="relative aspect-[9/16] w-full max-w-[280px] sm:max-w-[320px] rounded-3xl overflow-hidden border border-white/15 bg-black shadow-2xl p-2">
+            <div className="lg:col-span-5 flex items-center justify-center">
+              <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-white/20 bg-white shadow-2xl hover:shadow-sky-500/10 transition-all duration-300 group">
                 <Image
                   src="/products/safedrv/safe-drv-mobile-app.png"
                   alt="SAFE-DRV Driver Mobile App Registration and Login UI Demo"
                   fill
                   unoptimized
-                  className="object-contain"
-                  sizes="320px"
+                  className="object-cover group-hover:scale-[1.02] transition-transform duration-500"
+                  sizes="(max-width: 1024px) 100vw, 520px"
                 />
               </div>
             </div>
@@ -619,13 +601,13 @@ export default function SafeDrvProductPage() {
 
           {/* Admin Dashboard Preview Screenshot */}
           <div className="max-w-5xl mx-auto mb-14">
-            <div className="relative aspect-[16/9] w-full rounded-3xl overflow-hidden border border-slate-300 bg-slate-950 shadow-2xl group">
+            <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden border border-slate-300 bg-white shadow-2xl group">
               <Image
                 src="/products/safedrv/safe-drv-admin-dashboard.png"
                 alt="SAFE-DRV Enterprise Admin Portal and Test Auditing Dashboard"
                 fill
                 unoptimized
-                className="object-contain"
+                className="object-cover group-hover:scale-[1.01] transition-transform duration-500"
                 sizes="(max-width: 1200px) 100vw, 1100px"
               />
             </div>

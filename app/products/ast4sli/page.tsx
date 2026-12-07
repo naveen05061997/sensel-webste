@@ -29,6 +29,7 @@ import {
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
 import { useEnterpriseModal } from "@/context/EnterpriseModalContext";
+import DashboardShowcase from "@/components/products/DashboardShowcase";
 
 export default function Ast4sliProductPage() {
   const { openDemoModal } = useDemoModal();
@@ -72,10 +73,10 @@ export default function Ast4sliProductPage() {
       icon: Shield,
       title: "Rugged & Weatherproof",
       points: [
-        "Built to withstand tough weather conditions (IP67-rated enclosure & IK08 impact resistance).",
+        "Built to withstand tough weather conditions (IP67-rated enclosure & IK10 impact resistance).",
         "UV-resistant housing ensures decade-long longevity in extreme outdoor environments."
       ],
-      tag: "IP67 & IK08",
+      tag: "IP67 & IK10",
       color: "blue"
     },
     {
@@ -200,9 +201,9 @@ export default function Ast4sliProductPage() {
       category: "Physical & Mechanical",
       items: [
         { label: "Dimensions", value: "197 mm × 83 mm × 28 mm" },
-        { label: "Weight", value: "500 gms" },
+        { label: "Weight", value: "300 gms" },
         { label: "Ingress Protection", value: "IP67 (Waterproof & Dustproof submersible rating)" },
-        { label: "Impact Resistance", value: "IK08 (Vandal & heavy impact proof)" },
+        { label: "Impact Resistance", value: "IK10 (Vandal & heavy impact proof)" },
         { label: "Housing Material", value: "High-grade UV-resistant industrial polycarbonate" },
         { label: "Mounting Options", value: "Heavy-duty bolt mount / Magnetic bracket / Weldable bracket" }
       ]
@@ -273,9 +274,17 @@ export default function Ast4sliProductPage() {
                   <Sun className="h-3 w-3 text-amber-400" />
                   Asset-Smart™ Solar Series
                 </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-orange-500/15 via-white/10 to-emerald-500/15 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-bold text-white tracking-wide">
+                  <span className="inline-flex flex-col w-3 h-2 rounded-[2px] overflow-hidden shrink-0 border border-white/20" aria-hidden="true">
+                    <span className="h-1/3 bg-[#FF9933]" />
+                    <span className="h-1/3 bg-white" />
+                    <span className="h-1/3 bg-[#138808]" />
+                  </span>
+                  Made in India
+                </span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-semibold text-emerald-400">
                   <ShieldCheck className="h-3 w-3" />
-                  IP67 • 4G Cat 1 • IK08
+                  IP67 • 4G Cat 1 • IK10
                 </span>
               </div>
 
@@ -291,7 +300,7 @@ export default function Ast4sliProductPage() {
 
               {/* Description */}
               <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-3xl font-normal">
-                Sensel&apos;s <strong>AST4SLi</strong> is an industrial-grade, maintenance-free IoT tracker powered entirely by high-efficiency solar energy. Built for rail wagons, shipping containers, trailers, and heavy plant equipment, it integrates <strong>4G LTE Cat 1 connectivity with optional Dual M2M eSIM</strong>, rugged <strong>IP67 &amp; IK08 impact protection</strong>, BLE 5.0, and an internal <strong>5200 mAh (up to 7800 mAh)</strong> battery delivering <strong>90+ days of backup without sunlight</strong>.
+                Sensel&apos;s <strong>AST4SLi</strong> is an industrial-grade, maintenance-free IoT tracker powered entirely by high-efficiency solar energy. Built for rail wagons, shipping containers, trailers, and heavy plant equipment, it integrates <strong>4G LTE Cat 1 connectivity with optional Dual M2M eSIM</strong>, rugged <strong>IP67 &amp; IK10 impact protection</strong>, BLE 5.0, and an internal <strong>5200 mAh (up to 7800 mAh)</strong> battery delivering <strong>90+ days of backup without sunlight</strong>.
               </p>
 
               {/* Highlights Chips */}
@@ -310,7 +319,7 @@ export default function Ast4sliProductPage() {
                 </div>
                 <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
                   <Shield className="h-3.5 w-3.5 text-blue-400 shrink-0" />
-                  <span className="truncate">IP67 Rated &amp; IK08 Impact</span>
+                  <span className="truncate">IP67 Rated &amp; IK10 Impact</span>
                 </div>
                 <div className="flex items-center gap-1.5 bg-white/5 border border-white/10 rounded-lg px-2.5 py-1 text-xs text-slate-200">
                   <Radio className="h-3.5 w-3.5 text-purple-400 shrink-0" />
@@ -392,7 +401,7 @@ export default function Ast4sliProductPage() {
 
                     {/* Badge on Image */}
                     <div className="absolute bottom-2 right-2 bg-slate-900/90 text-white text-[10px] font-semibold px-2 py-0.5 rounded border border-white/10 backdrop-blur-md">
-                      197 × 83 × 28 mm • 500 g
+                      197 × 83 × 28 mm • 300 g
                     </div>
                   </div>
 
@@ -469,7 +478,7 @@ export default function Ast4sliProductPage() {
             </div>
 
             <div className="p-4 rounded-xl bg-white/5 border border-white/10 backdrop-blur-sm">
-              <div className="text-3xl sm:text-4xl font-extrabold text-slate-200 mb-1">IP67 &amp; IK08</div>
+              <div className="text-3xl sm:text-4xl font-extrabold text-slate-200 mb-1">IP67 &amp; IK10</div>
               <p className="text-xs sm:text-sm font-semibold text-white">Rugged &amp; Weatherproof</p>
               <p className="text-[11px] text-slate-400 mt-0.5">-20°C to +85°C outdoor rating</p>
             </div>
@@ -736,7 +745,7 @@ export default function Ast4sliProductPage() {
                 </div>
                 <h4 className="text-base font-bold text-slate-900 mb-2">Shipping Containers &amp; Flats</h4>
                 <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                  Track dry vans, reefers, and flat-racks across port yards, intermodal trains, and container terminals with IP67 maritime sealing and IK08 impact strength.
+                  Track dry vans, reefers, and flat-racks across port yards, intermodal trains, and container terminals with IP67 maritime sealing and IK10 impact strength.
                 </p>
               </div>
 
@@ -774,6 +783,17 @@ export default function Ast4sliProductPage() {
           </div>
         </div>
       </section>
+
+      {/* ═══════════════════════════════════════════════════════════════
+          ACTUAL DASHBOARD SCREENSHOTS SHOWCASE
+          ═══════════════════════════════════════════════════════════════ */}
+      <DashboardShowcase
+        badge="Actual Portal Telemetry UI"
+        heading="Live Rail-Wagon & Asset Tracking Dashboard Screenshots"
+        subheading="See how AST4SLi solar tracker telemetry appears inside Sensel's live portal—featuring real-time moving/halted status, battery percentage bars, interactive maps, route playback, and detailed route reports."
+        initialSlideId="live-status"
+        surface="slate"
+      />
 
       {/* ═══════════════════════════════════════════════════════════════
           BOTTOM CONVERSION CTA
@@ -816,7 +836,7 @@ export default function Ast4sliProductPage() {
               onClick={() => openEnterpriseModal("AST4SLi Custom Integration")}
               className="inline-flex items-center justify-center text-sm font-semibold text-slate-400 hover:text-white transition-colors px-4 py-2 cursor-pointer"
             >
-              Talk to Engineering Team →
+              Talk to our Experts →
             </button>
           </div>
 

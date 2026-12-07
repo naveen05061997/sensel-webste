@@ -101,7 +101,7 @@ const solutionsData = {
     recommended: [
       { 
         name: "ASSET-SMART AST4SLi", 
-        desc: "AST4SLi IP67, 4G, Optional Dual E-Sim, Upto 7800mAh, IK08", 
+        desc: "AST4SLi IP67, 4G, Optional Dual E-Sim, Upto 7800mAh, IK10", 
         link: "/products/ast4sli" 
       }
     ]
@@ -1445,7 +1445,7 @@ export default function SolutionDetail({ params }: { params: { slug: string } })
                       </h4>
                       <p className="text-xs sm:text-[13px] font-bold text-red-600 leading-snug">
                         AST4SLi IP67, 4G, Optional Dual E-Sim,<br />
-                        Upto 7800mAh, IK08
+                        Upto 7800mAh, IK10
                       </p>
                     </div>
 
@@ -1657,7 +1657,7 @@ export default function SolutionDetail({ params }: { params: { slug: string } })
                             params.slug === "cement-mining" ? "text-amber-400 hover:text-amber-300" : "text-secondary hover:text-orange-600"
                           }`}
                         >
-                          Talk to our engineering team.
+                          Talk to our Experts.
                         </button>
                       </p>
                    </div>

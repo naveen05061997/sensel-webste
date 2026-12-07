@@ -176,7 +176,7 @@ export default function EnterpriseIntegrationModal() {
                   id="enterprise-modal-title"
                   className="text-2xl sm:text-[26px] font-extrabold text-slate-900 tracking-tight leading-snug pr-8"
                 >
-                  Talk to Our Engineering Team
+                  Talk to our Experts
                 </h2>
                 
                 <p className="mt-1.5 text-xs sm:text-sm text-slate-600 leading-relaxed">
@@ -350,7 +350,7 @@ export default function EnterpriseIntegrationModal() {
                       </>
                     ) : (
                       <>
-                        Submit to Engineering Team
+                        Talk to our Experts
                         <ArrowRight className="h-4 w-4" />
                       </>
                     )}

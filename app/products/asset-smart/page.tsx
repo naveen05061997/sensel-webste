@@ -205,6 +205,14 @@ export default function AssetSmartProductPage() {
                   <Layers className="h-3.5 w-3.5" />
                   Asset Smart™ Platform
                 </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-orange-500/15 via-white/10 to-emerald-500/15 px-3 py-1 text-[11px] font-bold text-white tracking-wide">
+                  <span className="inline-flex flex-col w-3 h-2 rounded-[2px] overflow-hidden shrink-0 border border-white/20" aria-hidden="true">
+                    <span className="h-1/3 bg-[#FF9933]" />
+                    <span className="h-1/3 bg-white" />
+                    <span className="h-1/3 bg-[#138808]" />
+                  </span>
+                  Made in India
+                </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-blue-500/30 bg-blue-500/10 px-3 py-1 text-[11px] font-semibold text-blue-300">
                   <Award className="h-3.5 w-3.5" />
                   ISO 27001 &amp; ISO 9001

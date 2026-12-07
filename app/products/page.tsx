@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import DashboardShowcase from "@/components/products/DashboardShowcase";
 import { 
   ArrowRight, 
   Cpu, 
@@ -22,7 +23,9 @@ import {
   Database,
   Award,
   Maximize2,
-  Camera
+  Camera,
+  Droplets,
+  Shield
 } from "lucide-react";
 
 export const metadata = {
@@ -77,13 +80,13 @@ const hardwareProducts = [
     category: "Rail Wagons & Containers",
     badge: "Asset-Smart™ Solar",
     image: "/solution/AST4SLi.png",
-    dimensions: "197 × 83 × 28 mm • 500 g",
-    description: "Industrial maintenance-free IoT tracker powered by solar energy for rail wagons, containers, and flatbeds. Integrates 4G LTE Cat 1, Dual eSIM, and IP67 & IK08 protection.",
+    dimensions: "197 × 83 × 28 mm • 300 g",
+    description: "Industrial maintenance-free IoT tracker powered by solar energy for rail wagons, containers, and flatbeds. Integrates 4G LTE Cat 1, Dual eSIM, and IP67 & IK10 protection.",
     datasheetUrl: "/solution/AST4SLi.pdf",
     highlights: [
       { icon: Sun, text: "Monocrystalline Solar Panel" },
       { icon: Radio, text: "4G LTE Cat 1 + Dual eSIM" },
-      { icon: ShieldCheck, text: "IP67 Submersible & IK08" },
+      { icon: ShieldCheck, text: "IP67 Submersible & IK10" },
       { icon: BatteryCharging, text: "90+ Days Dark Reserve" }
     ],
     primarySpec: "Solar Maintenance-Free"
@@ -188,6 +191,45 @@ const enterpriseAdvantages = [
   }
 ];
 
+const hardwareCertificationSlides = [
+  {
+    icon: Droplets,
+    title: "IP67 Water Resistance",
+    subtitle: "Dust-Tight & Water-Resistant Enclosure",
+    accent: "text-sky-400 bg-sky-500/15 border-sky-400/30",
+  },
+  {
+    icon: Shield,
+    title: "IK10 Ruggedness",
+    subtitle: "High-Impact Mechanical Protection",
+    accent: "text-amber-400 bg-amber-500/15 border-amber-400/30",
+  },
+  {
+    icon: Radio,
+    title: "EMI / EMC Compliance",
+    subtitle: "Electromagnetic Compatibility Tested",
+    accent: "text-emerald-400 bg-emerald-500/15 border-emerald-400/30",
+  },
+  {
+    icon: ShieldCheck,
+    title: "AIS-140 Certified",
+    subtitle: "Automotive Regulatory Standard",
+    accent: "text-blue-400 bg-blue-500/15 border-blue-400/30",
+  },
+  {
+    icon: CheckCircle2,
+    title: "CE & RoHS Certified",
+    subtitle: "International Safety & Environmental Compliance",
+    accent: "text-violet-400 bg-violet-500/15 border-violet-400/30",
+  },
+  {
+    icon: Cpu,
+    title: "Made in India",
+    subtitle: "100% In-House R&D & Manufacturing",
+    accent: "text-orange-400 bg-orange-500/15 border-orange-400/30",
+  },
+];
+
 export default function ProductsPage() {
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 selection:bg-primary/20 selection:text-primary">
@@ -195,7 +237,7 @@ export default function ProductsPage() {
       {/* ═══════════════════════════════════════════════════════════════
           HERO SECTION (DARK ENTERPRISE TECH)
           ═══════════════════════════════════════════════════════════════ */}
-      <section className="relative overflow-hidden bg-[#070b14] text-white min-h-[100dvh] lg:h-screen lg:min-h-[640px] flex items-center justify-center pt-24 pb-8 sm:pt-26 sm:pb-10 lg:pt-20 lg:pb-6 border-b border-slate-800">
+      <section className="relative overflow-hidden bg-[#070b14] text-white min-h-[100dvh] lg:min-h-[680px] flex items-center justify-center pt-24 pb-10 sm:pt-28 sm:pb-12 lg:pt-24 lg:pb-10 border-b border-slate-800">
         
         {/* Subtle grid pattern & glowing mesh */}
         <div 
@@ -223,6 +265,14 @@ export default function ProductsPage() {
               <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/10 px-2.5 py-0.5 text-[11px] font-bold text-primary tracking-wide uppercase">
                 <Sparkles className="h-3 w-3" />
                 Sensel Technology Stack
+              </span>
+              <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-orange-500/15 via-white/10 to-emerald-500/15 px-2.5 py-0.5 text-[11px] font-bold text-white tracking-wide">
+                <span className="inline-flex flex-col w-3 h-2 rounded-[2px] overflow-hidden shrink-0 border border-white/20" aria-hidden="true">
+                  <span className="h-1/3 bg-[#FF9933]" />
+                  <span className="h-1/3 bg-white" />
+                  <span className="h-1/3 bg-[#138808]" />
+                </span>
+                Made in India
               </span>
               <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-emerald-400">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
@@ -270,21 +320,72 @@ export default function ProductsPage() {
 
           {/* Quick Metrics Strip */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-3 mt-6 pt-5 border-t border-slate-800/80">
+            <div className="bg-sky-500/10 border border-sky-400/30 rounded-lg p-2.5">
+              <div className="text-xl sm:text-2xl font-extrabold text-sky-400">50,000+</div>
+              <div className="text-[11px] text-slate-300 font-medium mt-0.5">Active Telematics Units</div>
+            </div>
             <div className="bg-white/5 border border-white/10 rounded-lg p-2.5">
               <div className="text-xl sm:text-2xl font-extrabold text-white">4+</div>
-              <div className="text-[11px] text-slate-400 mt-0.5">Rugged Hardware Trackers</div>
+              <div className="text-[11px] text-slate-400 mt-0.5">Hardware Categories</div>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-lg p-2.5">
               <div className="text-xl sm:text-2xl font-extrabold text-emerald-400">2</div>
-              <div className="text-[11px] text-slate-400 mt-0.5">Intelligent Cloud Platforms</div>
+              <div className="text-[11px] text-slate-400 mt-0.5">Software Platforms</div>
             </div>
             <div className="bg-white/5 border border-white/10 rounded-lg p-2.5">
               <div className="text-xl sm:text-2xl font-extrabold text-amber-400">AIS-140</div>
               <div className="text-[11px] text-slate-400 mt-0.5">&amp; CE / RoHS Certified</div>
             </div>
-            <div className="bg-white/5 border border-white/10 rounded-lg p-2.5">
-              <div className="text-xl sm:text-2xl font-extrabold text-sky-400">50,000+</div>
-              <div className="text-[11px] text-slate-400 mt-0.5">Active Telematics Units</div>
+          </div>
+
+          {/* Moving Hardware Certifications & Highlights Banner */}
+          <div className="mt-5 pt-4 border-t border-slate-800/80">
+            <div className="flex items-center justify-between gap-2 mb-2.5">
+              <span className="inline-flex items-center gap-1.5 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-slate-400">
+                <Award className="h-3.5 w-3.5 text-amber-400" />
+                Hardware Certifications &amp; Rugged Highlights
+              </span>
+              <span className="hidden sm:inline text-[10px] text-slate-500">
+                Hover to pause
+              </span>
+            </div>
+
+            <div className="relative overflow-hidden rounded-xl">
+              {/* Edge fade masks */}
+              <div className="pointer-events-none absolute inset-y-0 left-0 w-10 sm:w-16 bg-gradient-to-r from-[#070b14] to-transparent z-10" />
+              <div className="pointer-events-none absolute inset-y-0 right-0 w-10 sm:w-16 bg-gradient-to-l from-[#070b14] to-transparent z-10" />
+
+              <div className="flex w-max animate-marquee hover:[animation-play-state:paused]">
+                {[0, 1].map((dupIndex) => (
+                  <div
+                    key={dupIndex}
+                    aria-hidden={dupIndex === 1}
+                    className="flex shrink-0 items-center gap-3 pr-3"
+                  >
+                    {hardwareCertificationSlides.map((cert, idx) => {
+                      const Icon = cert.icon;
+                      return (
+                        <div
+                          key={`${dupIndex}-${idx}`}
+                          className="flex items-center gap-3 rounded-xl border border-white/10 bg-white/[0.04] hover:bg-white/[0.08] hover:border-white/20 px-4 py-2.5 backdrop-blur-sm transition-colors"
+                        >
+                          <div className={`w-8 h-8 rounded-lg border flex items-center justify-center shrink-0 ${cert.accent}`}>
+                            <Icon className="h-4 w-4" />
+                          </div>
+                          <div className="whitespace-nowrap">
+                            <div className="text-xs font-bold text-white leading-tight">
+                              {cert.title}
+                            </div>
+                            <div className="text-[10px] text-slate-400 mt-0.5 leading-tight">
+                              {cert.subtitle}
+                            </div>
+                          </div>
+                        </div>
+                      );
+                    })}
+                  </div>
+                ))}
+              </div>
             </div>
           </div>
 
@@ -500,6 +601,17 @@ export default function ProductsPage() {
       </section>
 
       {/* ═══════════════════════════════════════════════════════════════
+          ACTUAL DASHBOARD SCREENSHOTS SHOWCASE
+          ═══════════════════════════════════════════════════════════════ */}
+      <DashboardShowcase
+        badge="Actual Product Dashboards"
+        heading="Real Product Usage & Live Dashboard UI"
+        subheading="Explore actual screenshots from Sensel's live tracking portal—displaying real-time location tables, interactive MapmyIndia views, route playback with halt and overspeed markers, and detailed operational reports."
+        initialSlideId="live-map"
+        surface="white"
+      />
+
+      {/* ═══════════════════════════════════════════════════════════════
           ENTERPRISE ADVANTAGES (WHY SENSEL HARDWARE & SOFTWARE)
           ═══════════════════════════════════════════════════════════════ */}
       <section id="advantages" className="py-16 sm:py-20 bg-slate-50 border-b border-slate-200 scroll-mt-24">
@@ -565,7 +677,7 @@ export default function ProductsPage() {
               href="/contact"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-primary text-white font-bold text-sm shadow-lg shadow-primary/30 hover:bg-primary/90 transition-all cursor-pointer"
             >
-              <span>Contact Engineering Team</span>
+              <span>Talk to our Experts</span>
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link

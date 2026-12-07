@@ -274,6 +274,14 @@ export default function Vtx10cProductPage() {
                   <Cpu className="h-3 w-3" />
                   Fleet-Smart™ Hardware
                 </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-orange-500/15 via-white/10 to-emerald-500/15 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-bold text-white tracking-wide">
+                  <span className="inline-flex flex-col w-3 h-2 rounded-[2px] overflow-hidden shrink-0 border border-white/20" aria-hidden="true">
+                    <span className="h-1/3 bg-[#FF9933]" />
+                    <span className="h-1/3 bg-white" />
+                    <span className="h-1/3 bg-[#138808]" />
+                  </span>
+                  Made in India
+                </span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-amber-500/30 bg-amber-500/10 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-semibold text-amber-300">
                   <AlertTriangle className="h-3 w-3" />
                   Hazardous Goods &amp; Tankers
@@ -871,7 +879,7 @@ export default function Vtx10cProductPage() {
               onClick={() => openEnterpriseModal("VTX 10 C Custom Integration")}
               className="inline-flex items-center justify-center text-sm font-semibold text-slate-400 hover:text-white transition-colors px-4 py-2 cursor-pointer"
             >
-              Talk to Engineering Team →
+              Talk to our Experts →
             </button>
           </div>
 

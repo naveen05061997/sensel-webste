@@ -258,6 +258,14 @@ export default function SafeDrvProductPage() {
                   <ShieldCheck className="h-3 w-3" />
                   Sensel™ SAFE-DRV
                 </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-orange-500/15 via-white/10 to-emerald-500/15 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-bold text-white tracking-wide">
+                  <span className="inline-flex flex-col w-3 h-2 rounded-[2px] overflow-hidden shrink-0 border border-white/20" aria-hidden="true">
+                    <span className="h-1/3 bg-[#FF9933]" />
+                    <span className="h-1/3 bg-white" />
+                    <span className="h-1/3 bg-[#138808]" />
+                  </span>
+                  Made in India
+                </span>
                 <span className="inline-flex items-center gap-1 rounded-full border border-sky-500/30 bg-sky-500/10 px-2.5 py-0.5 text-[10px] sm:text-[11px] font-semibold text-sky-300">
                   <Camera className="h-3 w-3" />
                   AI Face Verification

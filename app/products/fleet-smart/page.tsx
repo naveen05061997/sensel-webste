@@ -34,6 +34,7 @@ import {
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
 import { useEnterpriseModal } from "@/context/EnterpriseModalContext";
+import DashboardShowcase from "@/components/products/DashboardShowcase";
 
 export default function FleetSmartProductPage() {
   const { openDemoModal } = useDemoModal();
@@ -218,6 +219,14 @@ export default function FleetSmartProductPage() {
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-primary/40 bg-primary/15 px-3 py-1 text-[11px] font-bold text-blue-300 tracking-wide uppercase">
                   <Layers className="h-3.5 w-3.5" />
                   Fleet Smart™ Platform
+                </span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-orange-400/40 bg-gradient-to-r from-orange-500/15 via-white/10 to-emerald-500/15 px-3 py-1 text-[11px] font-bold text-white tracking-wide">
+                  <span className="inline-flex flex-col w-3 h-2 rounded-[2px] overflow-hidden shrink-0 border border-white/20" aria-hidden="true">
+                    <span className="h-1/3 bg-[#FF9933]" />
+                    <span className="h-1/3 bg-white" />
+                    <span className="h-1/3 bg-[#138808]" />
+                  </span>
+                  Made in India
                 </span>
                 <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-semibold text-emerald-300">
                   <Award className="h-3.5 w-3.5" />
@@ -604,6 +613,17 @@ export default function FleetSmartProductPage() {
           </div>
         </div>
       </section>
+
+      {/* ═══════════════════════════════════════════════════════════════
+          ACTUAL DASHBOARD SCREENSHOTS SHOWCASE
+          ═══════════════════════════════════════════════════════════════ */}
+      <DashboardShowcase
+        badge="Actual Fleet Smart™ UI"
+        heading="Actual Live Tracking & Route Playback Dashboards"
+        subheading="Inspect real screenshots from Sensel's live portal—showing live vehicle status, interactive MapmyIndia tracking, route playback with halt, idling, and overspeed markers, and detailed route reports."
+        initialSlideId="route-playback"
+        surface="white"
+      />
 
       {/* ═══════════════════════════════════════════════════════════════
           SECTION 4: RELIABILITY, SECURITY & QUALITY YOU CAN TRUST

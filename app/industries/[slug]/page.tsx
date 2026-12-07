@@ -2000,7 +2000,7 @@ export default function IndustryDetailPage({ params }: { params: { slug: string 
                 href="/contact-us"
                 className="inline-flex items-center justify-center gap-2 rounded-xl text-xs sm:text-sm font-bold border border-white/20 bg-white/5 hover:bg-white/10 text-white backdrop-blur-sm h-12 px-8 transition-all hover:-translate-y-0.5"
               >
-                <span>Speak with an Engineer</span>
+                <span>Talk to our Experts</span>
               </Link>
             </div>
 

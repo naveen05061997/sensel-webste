@@ -679,7 +679,7 @@ export default function SolutionDetail({
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    PESO &amp; AIS-140 Compliant
+                    Smart Journey Risk Management
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
@@ -786,10 +786,6 @@ export default function SolutionDetail({
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
                     Trip & Turnaround Time (TAT) Analytics
-                  </span>
-                  <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    Automated Weighbridge Integration
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />

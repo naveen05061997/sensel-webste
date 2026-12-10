@@ -102,7 +102,6 @@ const industriesDatabase: Record<string, IndustryDetailData> = {
     image: "/solution/work-hour-site-efficiency.png",
     stats: [
       { value: "99.5%", label: "Fuel Accuracy", desc: "Digital probe anti-siphoning alerts" },
-      { value: "100%", label: "Zero-Wiring Billing", desc: "Certified engine runtime audit logs" },
       { value: "30%+", label: "Idle & TAT Reduction", desc: "Optimized cycle times & tipper queues" },
       { value: "IP67", label: "Dust & Submersible", desc: "Built for extreme construction environments" },
     ],
@@ -733,7 +732,7 @@ export default function IndustryDetailPage({
             </div>
 
             {/* Key Proof-Point Stats Grid */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 pt-4 sm:pt-5 max-w-4xl">
+            <div className={`grid grid-cols-2 ${data.stats.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-4"} gap-3 sm:gap-4 pt-4 sm:pt-5 max-w-4xl`}>
               {data.stats.map((st, i) => (
                 <div key={i} className="p-3.5 sm:p-4 rounded-xl bg-white/5 border border-white/10 hover:border-white/20 transition-colors">
                   <p className="text-xl sm:text-2xl font-black text-white">{st.value}</p>

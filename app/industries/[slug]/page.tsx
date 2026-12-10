@@ -628,7 +628,12 @@ const otherIndustriesList = [
   { slug: "enterprise-fleet", title: "Enterprise Fleet", icon: Truck },
 ];
 
-export default function IndustryDetailPage({ params }: { params: { slug: string } }) {
+export default function IndustryDetailPage({
+  params: paramsPromise,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const params = React.use(paramsPromise);
   const data = getIndustryData(params.slug);
   const { openDemoModal } = useDemoModal();
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);

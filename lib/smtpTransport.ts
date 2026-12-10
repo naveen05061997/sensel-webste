@@ -66,38 +66,6 @@ function buildMimeMessage(options: SmtpSendOptions): string {
  * Works directly in Node.js / Next.js without requiring external npm packages.
  */
 export async function sendMailViaSmtp(options: SmtpSendOptions): Promise<{ success: boolean; messageId: string }> {
-  // If nodemailer is installed in the project, prefer it
-  try {
-    // eslint-disable-next-line @typescript-eslint/no-var-requires
-    const nodemailer = require("nodemailer");
-    if (nodemailer && typeof nodemailer.createTransport === "function") {
-      const transporter = nodemailer.createTransport({
-        host: options.host,
-        port: options.port,
-        secure: options.port === 465,
-        auth: {
-          user: options.user,
-          pass: options.pass,
-        },
-      });
-
-      const info = await transporter.sendMail({
-        from: `"${options.fromName || "Sensel Telematics"}" <${options.fromEmail}>`,
-        to: options.to,
-        cc: options.cc,
-        bcc: options.bcc,
-        replyTo: options.replyTo,
-        subject: options.subject,
-        text: options.text,
-        html: options.html,
-      });
-
-      return { success: true, messageId: info.messageId || "sent-via-nodemailer" };
-    }
-  } catch {
-    // Fall through to native SMTP engine
-  }
-
   // Native SMTP implementation
   return new Promise((resolve, reject) => {
     const isDirectTls = options.port === 465;

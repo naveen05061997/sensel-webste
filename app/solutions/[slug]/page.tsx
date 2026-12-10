@@ -1,5 +1,6 @@
 "use client";
 
+import { use } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { ArrowLeft, CheckCircle2, ChevronRight, AlertCircle, ArrowRight, Sparkles, FileText, Download, Sun, ShieldAlert, Layers } from "lucide-react";
@@ -155,7 +156,12 @@ const solutionsData = {
   }
 };
 
-export default function SolutionDetail({ params }: { params: { slug: string } }) {
+export default function SolutionDetail({
+  params: paramsPromise,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const params = use(paramsPromise);
   const { openDemoModal } = useDemoModal();
   const { openEnterpriseModal } = useEnterpriseModal();
   const solution = solutionsData[params.slug as keyof typeof solutionsData];

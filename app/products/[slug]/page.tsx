@@ -2,7 +2,12 @@ import Link from "next/link";
 import { ArrowLeft, Download, ChevronRight, FileText } from "lucide-react";
 import { redirect } from "next/navigation";
 
-export default function ProductDetail({ params }: { params: { slug: string } }) {
+export default async function ProductDetail({
+  params: paramsPromise,
+}: {
+  params: Promise<{ slug: string }>;
+}) {
+  const params = await paramsPromise;
   if (params.slug === "ast3r-ac" || params.slug === "ast3rc") {
     redirect("/products/ast3rc");
   }

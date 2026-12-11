@@ -123,8 +123,9 @@ const keyFeatures: FeatureCard[] = [
       suffix: " on dashboard.",
     },
     bullet2: {
-      prefix: "Vibration based engine ",
-      bold: "ON/OFF detection.",
+      prefix: "Machine ",
+      bold: "Idling / Actual Working",
+      suffix: " detection.",
     },
   },
   {

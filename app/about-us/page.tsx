@@ -99,7 +99,7 @@ export default function AboutUsPage() {
               </span>
               <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white border border-slate-200 shadow-2xs">
                 <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                Over 1,000,000 Assets Monitored
+                75K+ Assets Enabled
               </span>
             </div>
           </div>
@@ -217,8 +217,8 @@ export default function AboutUsPage() {
               <p className="text-sm text-slate-600">Pioneering indigenous IoT and telematics across India.</p>
             </div>
             <div className="p-8 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs hover:border-slate-300 hover:shadow-md transition-all">
-              <div className="text-5xl font-extrabold text-primary mb-3">1M+</div>
-              <h4 className="text-lg font-bold text-slate-900 mb-1.5">Assets Tracked</h4>
+              <div className="text-5xl font-extrabold text-primary mb-3">75K+</div>
+              <h4 className="text-lg font-bold text-slate-900 mb-1.5">Assets Enabled</h4>
               <p className="text-sm text-slate-600">Managing mission-critical fleet and stationary assets 24/7.</p>
             </div>
             <div className="p-8 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs hover:border-slate-300 hover:shadow-md transition-all">

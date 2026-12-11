@@ -224,7 +224,7 @@ export default function AboutUsPage() {
             <div className="p-8 rounded-2xl bg-slate-50 border border-slate-200/80 shadow-xs hover:border-slate-300 hover:shadow-md transition-all">
               <div className="text-5xl font-extrabold text-primary mb-3">500+</div>
               <h4 className="text-lg font-bold text-slate-900 mb-1.5">Enterprise Clients</h4>
-              <p className="text-sm text-slate-600">Trusted by India&apos;s leading conglomerates, mines, and fleets.</p>
+              <p className="text-sm text-slate-600">Trusted by India&apos;s leading conglomerates.</p>
             </div>
          </div>
       </div>

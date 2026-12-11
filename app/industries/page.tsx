@@ -178,7 +178,7 @@ const industriesData: IndustryItem[] = [
       },
       {
         icon: ShieldAlert,
-        title: "Instant Deviation & Excursion Alerts",
+        title: "Instant Deviation & Exception Alerts",
         desc: "Immediate SMS and app alerts when temperatures exceed safe limits due to door openings or cooling failures.",
       },
       {
@@ -448,8 +448,8 @@ export default function IndustriesPage() {
             {/* Proof Points Bar */}
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 sm:gap-3 pt-3 sm:pt-4 max-w-4xl mx-auto">
               <div className="p-2.5 sm:p-3 rounded-xl bg-white/5 border border-white/10 text-center hover:border-white/20 transition-colors">
-                <p className="text-xl sm:text-2xl font-black text-white">50,000+</p>
-                <p className="text-[11px] sm:text-xs font-semibold text-slate-300 mt-0.5">Active Connected Units</p>
+                <p className="text-xl sm:text-2xl font-black text-white">75,000+</p>
+                <p className="text-[11px] sm:text-xs font-semibold text-slate-300 mt-0.5">Assets Enabled</p>
                 <p className="text-[10px] sm:text-[11px] text-slate-400 mt-0.5">Across India &amp; Global Trade</p>
               </div>
               <div className="p-2.5 sm:p-3 rounded-xl bg-white/5 border border-white/10 text-center hover:border-white/20 transition-colors">
@@ -769,20 +769,20 @@ export default function IndustriesPage() {
                 </tr>
                 <tr className="hover:bg-white/5 transition-colors">
                   <td className="p-4 font-bold text-white">Hazardous Goods &amp; Tankers</td>
-                  <td className="p-4">Emergency SOS, safe loading &amp; driver fatigue</td>
+                  <td className="p-4">Emergency SOS, JRM risks, safe loading &amp; driver fatigue</td>
                   <td className="p-4">
                     <Link href="/products/vtx10c" className="text-primary font-bold hover:underline">VTX 10 C Telematics</Link>
                   </td>
-                  <td className="p-4">Panic Switch, Fuel, Temp, A/C</td>
+                  <td className="p-4">Panic Switch, JRM, Fuel, Temp, A/C</td>
                   <td className="p-4">AIS-140 &amp; PESO Aligned</td>
                 </tr>
                 <tr className="hover:bg-white/5 transition-colors">
                   <td className="p-4 font-bold text-white">Logistics &amp; Supply Chain</td>
-                  <td className="p-4">Fuel theft, JRM risks, gatepass &amp; SAP sync</td>
+                  <td className="p-4">Fuel theft, gatepass &amp; SAP sync</td>
                   <td className="p-4">
                     <Link href="/products/vtx10c" className="text-primary font-bold hover:underline">VTX 10 C Telematics</Link>
                   </td>
-                  <td className="p-4">Fuel Siphon Sensor, JRM, Gatepass, OTP</td>
+                  <td className="p-4">Fuel Siphon Sensor, Gatepass, OTP</td>
                   <td className="p-4">AIS-140 &amp; Dual Cloud Redundancy</td>
                 </tr>
                 <tr className="hover:bg-white/5 transition-colors">

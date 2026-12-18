@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import SiteChrome from "@/components/layout/SiteChrome";
 import { DemoModalProvider } from "@/context/DemoModalContext";
 import RequestDemoModal from "@/components/modal/RequestDemoModal";
 import { EnterpriseModalProvider } from "@/context/EnterpriseModalContext";
@@ -32,14 +33,15 @@ export default function RootLayout({
         <DemoModalProvider>
           <EnterpriseModalProvider>
             <CookieConsentProvider>
-              <Navbar />
-              <main className="flex-1">
+              <SiteChrome
+                navbar={<Navbar />}
+                footer={<Footer />}
+                cookieConsent={<CookieConsent />}
+              >
                 {children}
-              </main>
-              <Footer />
+              </SiteChrome>
               <RequestDemoModal />
               <EnterpriseIntegrationModal />
-              <CookieConsent />
             </CookieConsentProvider>
           </EnterpriseModalProvider>
         </DemoModalProvider>

@@ -87,8 +87,8 @@ export default function ContactAndroidClient() {
   };
 
   return (
-    <div className="min-h-screen bg-slate-50/70 pt-24 pb-16 px-4 sm:px-6 flex flex-col items-center justify-start">
-      <div className="w-full max-w-md bg-white rounded-3xl shadow-[0_12px_40px_rgba(15,23,42,0.08)] border border-slate-200/80 overflow-hidden">
+    <div className="min-h-screen bg-white sm:bg-slate-50/70 py-0 sm:py-8 px-0 sm:px-6 flex flex-col items-center justify-start">
+      <div className="w-full max-w-md bg-white sm:rounded-3xl sm:shadow-[0_12px_40px_rgba(15,23,42,0.08)] sm:border sm:border-slate-200/80 overflow-hidden">
         {/* Top Blue Accent Bar */}
         <div className="h-2 w-full bg-gradient-to-r from-blue-500 via-sky-500 to-blue-600" />
 

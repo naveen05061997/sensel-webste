@@ -18,8 +18,8 @@ const CONTACT_ITEMS: ContactItem[] = [
   {
     id: "phone",
     label: "Phone",
-    value: "+91-8047189416",
-    href: "tel:+918047189416",
+    value: "08047189416",
+    href: "tel:08047189416",
     icon: Phone,
     iconBg: "bg-blue-50",
     iconColor: "text-blue-600",
@@ -27,8 +27,8 @@ const CONTACT_ITEMS: ContactItem[] = [
   {
     id: "email",
     label: "Email",
-    value: "support@sensel.in",
-    href: "mailto:support@sensel.in",
+    value: "asg-support@sensel.in",
+    href: "mailto:asg-support@sensel.in",
     icon: Mail,
     iconBg: "bg-rose-50",
     iconColor: "text-rose-500",

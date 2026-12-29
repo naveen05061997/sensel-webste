@@ -13,6 +13,11 @@ import "./globals.css";
 
 const manrope = Manrope({ subsets: ["latin"] });
 
+// Revalidate prerendered pages via ISR so AWS Amplify Gen 3's Next.js adapter
+// does not pack all static prerender artifacts into an oversized (>3.9 KB)
+// deny-list regex that Amplify's edge router rejects during deployment.
+export const revalidate = 86400;
+
 export const metadata: Metadata = {
   title: "Sensel | Intelligent Enterprise IoT",
   description: "One of India's most trusted and innovative end-to-end telematics and IoT solution providers.",

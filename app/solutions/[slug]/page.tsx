@@ -19,7 +19,7 @@ const solutionsData = {
   "work-hour-monitor": {
     title: "Work Hour Monitor",
     heroImage: "/solution/work-hour-meter.png",
-    headline: "Track equipment runtime accurately with vibration sensing.",
+    headline: "Track equipment runtime and idle time accurately",
     description1: "The Sensel Work Hour Monitor is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data with zero wiring.",
     description2: "Ideal for construction, mining, and equipment rental businesses across a wide range of machinery—including diesel generators, excavators, cranes, and forklifts—this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.",
     features: [
@@ -39,7 +39,7 @@ const solutionsData = {
   "work-hour-meter": {
     title: "Work Hour Monitor",
     heroImage: "/solution/work-hour-meter.png",
-    headline: "Track equipment runtime accurately with vibration sensing.",
+    headline: "Track equipment runtime and idle time accurately",
     description1: "The Sensel Work Hour Monitor is an innovative telematics solution designed to accurately track the operational hours of heavy machinery and equipment. Utilizing advanced vibration sensors, it detects when an engine is running, providing precise utilization data with zero wiring.",
     description2: "Ideal for construction, mining, and equipment rental businesses across a wide range of machinery—including diesel generators, excavators, cranes, and forklifts—this solution ensures you bill accurately, schedule maintenance on time, and prevent unauthorized usage.",
     features: [
@@ -269,15 +269,7 @@ export default function SolutionDetail({
                 <div className="flex flex-wrap gap-2.5 pt-1.5">
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    Vibration Engine Detection
-                  </span>
-                  <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    Zero Wiring
-                  </span>
-                  <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
-                    <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    IP67 Rugged Enclosure
+                    Wired and Wire free Models
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
@@ -285,7 +277,7 @@ export default function SolutionDetail({
                   </span>
                   <span className="inline-flex items-center text-xs sm:text-sm text-slate-300 bg-white/5 border border-white/10 rounded-lg px-3 py-1.5 backdrop-blur-sm">
                     <CheckCircle2 className="h-4 w-4 text-emerald-400 mr-2 shrink-0" />
-                    BLE Support
+                    Sudden Braking/Acceleration
                   </span>
                 </div>
 

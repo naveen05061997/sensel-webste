@@ -105,7 +105,8 @@ const keyFeatures: FeatureCard[] = [
     title: "Built for Tough Environments",
     bullet1: {
       prefix: "Ideal for ",
-      bold: "Construction and Mining Vehicles.",
+      bold: "battery or diesel forklifts",
+      suffix: " besides other MHE, construction & mining fleet.",
     },
     bullet2: {
       suffix: "Dust, vibration, and weather-resistant housing.",

@@ -6,7 +6,7 @@ import { usePathname } from "next/navigation";
 import {
   Menu, X, ChevronDown,
   Clock, Truck, Sun, ShieldAlert, Factory,
-  Cpu, Layers, HardHat, Snowflake, ArrowRight, ShieldCheck,
+  Cpu, Layers, HardHat, Snowflake, ArrowRight, ShieldCheck, Warehouse,
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
 
@@ -60,10 +60,11 @@ export default function Navbar() {
   ];
 
   const industries = [
-    { title: "Construction", href: "/industries/construction", icon: <HardHat   className="h-4 w-4" /> },
-    { title: "Cold Chain",   href: "/industries/cold-chain",   icon: <Snowflake className="h-4 w-4" /> },
-    { title: "Logistics",    href: "/industries/logistics",    icon: <Truck     className="h-4 w-4" /> },
-    { title: "Mining",       href: "/industries/mining",       icon: <Factory   className="h-4 w-4" /> },
+    { title: "MHE Monitoring for Warehouses", href: "/industries/mhe-monitoring-warehouses", icon: <Warehouse className="h-4 w-4 shrink-0" /> },
+    { title: "Construction", href: "/industries/construction", icon: <HardHat   className="h-4 w-4 shrink-0" /> },
+    { title: "Cold Chain",   href: "/industries/cold-chain",   icon: <Snowflake className="h-4 w-4 shrink-0" /> },
+    { title: "Logistics",    href: "/industries/logistics",    icon: <Truck     className="h-4 w-4 shrink-0" /> },
+    { title: "Mining",       href: "/industries/mining",       icon: <Factory   className="h-4 w-4 shrink-0" /> },
   ];
 
   /* ── Pill classes: transparent at top, solid on scroll, hover, or non-home pages ── */
@@ -158,11 +159,11 @@ export default function Navbar() {
                           <li key={i}>
                             <Link
                               href={ind.href}
-                              className="flex items-center gap-2.5 text-sm font-medium text-white/65 hover:text-white transition-colors duration-150"
+                              className="flex items-start gap-2.5 text-sm font-medium text-white/65 hover:text-white transition-colors duration-150 leading-snug"
                               onClick={closeMenu}
                             >
-                              <span className="text-white/35">{ind.icon}</span>
-                              {ind.title}
+                              <span className="text-white/35 shrink-0 mt-0.5">{ind.icon}</span>
+                              <span>{ind.title}</span>
                             </Link>
                           </li>
                         ))}
@@ -325,6 +326,27 @@ export default function Navbar() {
                     >
                       <span className="text-white/30">{item.icon}</span>
                       {item.title}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+
+              {/* Divider */}
+              <div className="border-t border-white/8" />
+
+              {/* By Industry */}
+              <div>
+                <h3 className="text-[10px] font-bold uppercase tracking-[0.22em] text-white/30 mb-4">By Industry</h3>
+                <div className="space-y-3">
+                  {industries.map((ind, i) => (
+                    <Link
+                      key={i}
+                      href={ind.href}
+                      className="flex items-center gap-3 text-[15px] font-medium text-white/75 hover:text-white transition-colors py-1"
+                      onClick={closeMenu}
+                    >
+                      <span className="text-white/30 shrink-0">{ind.icon}</span>
+                      <span>{ind.title}</span>
                     </Link>
                   ))}
                 </div>

@@ -39,7 +39,7 @@ const otherIndustriesList = [
   { slug: "logistics", title: "Logistics & Rail Freight", icon: Package },
 ];
 
-export default function MheMonitoringWarehousesPage() {
+export default function MheMonitoringWarehousesView() {
   const { openDemoModal } = useDemoModal();
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 

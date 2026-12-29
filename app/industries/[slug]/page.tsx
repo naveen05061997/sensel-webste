@@ -54,9 +54,11 @@ import {
   Share2,
   Shield,
   Eye,
-  Bell
+  Bell,
+  Warehouse
 } from "lucide-react";
 import { useDemoModal } from "@/context/DemoModalContext";
+import MheMonitoringWarehousesView from "@/components/industries/MheMonitoringWarehousesView";
 
 /* ─────────────────────────────────────────────────────────────
    Comprehensive Industry Data Dictionary
@@ -619,12 +621,12 @@ function getIndustryData(rawSlug: string): IndustryDetailData {
 }
 
 const otherIndustriesList = [
+  { slug: "mhe-monitoring-warehouses", title: "MHE Monitoring for Warehouses", icon: Warehouse },
   { slug: "construction", title: "Construction & Infrastructure", icon: HardHat },
   { slug: "mining", title: "Mining & Quarrying", icon: Pickaxe },
   { slug: "cold-chain", title: "Cold Chain & Pharma", icon: Snowflake },
   { slug: "hazardous-cargo", title: "Hazardous & Chemicals", icon: ShieldAlert },
   { slug: "logistics", title: "Logistics & Rail Freight", icon: Package },
-  { slug: "enterprise-fleet", title: "Enterprise Fleet", icon: Truck },
 ];
 
 export default function IndustryDetailPage({
@@ -633,9 +635,20 @@ export default function IndustryDetailPage({
   params: Promise<{ slug: string }>;
 }) {
   const params = React.use(paramsPromise);
-  const data = getIndustryData(params.slug);
   const { openDemoModal } = useDemoModal();
   const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
+
+  const normalizedSlug = params.slug.toLowerCase().trim();
+  if (
+    normalizedSlug === "mhe-monitoring-warehouses" ||
+    normalizedSlug.includes("mhe") ||
+    normalizedSlug.includes("warehouse") ||
+    normalizedSlug.includes("forklift")
+  ) {
+    return <MheMonitoringWarehousesView />;
+  }
+
+  const data = getIndustryData(params.slug);
 
   const toggleFaq = (idx: number) => {
     setOpenFaqIndex(openFaqIndex === idx ? null : idx);

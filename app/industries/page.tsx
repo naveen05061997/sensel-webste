@@ -41,7 +41,7 @@ import { useDemoModal } from "@/context/DemoModalContext";
 /* ─────────────────────────────────────────────────────────────
    Industry Categories & Comprehensive Data
    ───────────────────────────────────────────────────────────── */
-type IndustryCategory = "all" | "heavy" | "logistics" | "coldchain" | "hazardous" | "fleet";
+type IndustryCategory = "all" | "mhe" | "heavy" | "logistics" | "coldchain" | "hazardous" | "fleet";
 
 interface IndustryItem {
   id: string;
@@ -68,6 +68,49 @@ interface IndustryItem {
 }
 
 const industriesData: IndustryItem[] = [
+  {
+    id: "mhe-monitoring-warehouses",
+    category: "mhe",
+    categoryLabel: "Warehouse & MHE",
+    title: "MHE Monitoring for Warehouses",
+    slug: "mhe-monitoring-warehouses",
+    badge: "VTX11d Wired Point Solution",
+    headline: "Accurate work hours, idle hours & unsafe usage monitoring for forklifts and warehouse MHE.",
+    description: "Sensel’s dedicated point solution for warehouse Material Handling Equipment (MHE)—including battery and diesel forklifts, reach trucks, and pallet stackers—delivers shift-wise work hours, idle hours, and real-time sudden braking and harsh acceleration alerts powered by the VTX11d wired device.",
+    image: "/industries/mhe/warehouse-forklift-rack.jpg",
+    fallbackImage: "/industries/mhe/warehouse-forklift-operations.jpg",
+    stats: [
+      { value: "Work Hours", label: "Active Runtime Tracking" },
+      { value: "Idle Hours", label: "Unproductive Time Split" },
+      { value: "VTX11d", label: "Wired MHE Device" },
+    ],
+    capabilities: [
+      {
+        icon: Clock,
+        title: "Accurate Work Hours",
+        desc: "Capture exact shift-wise active operating hours for battery and diesel forklifts, reach trucks, and pallet stackers.",
+      },
+      {
+        icon: Gauge,
+        title: "Precise Idle Hours",
+        desc: "Separate unproductive power-ON or engine-ON idling from real MHE work to cut fuel waste and protect battery life.",
+      },
+      {
+        icon: AlertTriangle,
+        title: "Unsafe Usage (Sudden Braking & Acceleration)",
+        desc: "Detect sudden braking and harsh acceleration across warehouse aisles to prevent collisions and rack damage.",
+      },
+    ],
+    pairedHardware: {
+      name: "VTX11d Wired Telematics Unit",
+      model: "VTX11d",
+      tagline: "Wired Device Solution for Battery & Diesel Forklifts and MHE",
+      href: "/industries/mhe-monitoring-warehouses#vtx11d-hardware",
+      image: "/solution/VTX10c.png",
+      badge: "Wired MHE Solution",
+    },
+    solutionHref: "/industries/mhe-monitoring-warehouses",
+  },
   {
     id: "construction",
     category: "heavy",
@@ -399,7 +442,7 @@ export default function IndustriesPage() {
             <div className="flex items-center gap-2">
               <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-2.5 py-0.5 rounded-full">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                6 Mission-Critical Sectors
+                7 Mission-Critical Sectors
               </span>
             </div>
           </div>
@@ -482,7 +525,8 @@ export default function IndustriesPage() {
           <div className="flex items-center gap-2 overflow-x-auto no-scrollbar justify-start lg:justify-center py-1">
             
             {[
-              { id: "all", label: "All Industries (6)" },
+              { id: "all", label: "All Industries (7)" },
+              { id: "mhe", label: "MHE & Warehouses" },
               { id: "heavy", label: "Heavy Industry & Mining" },
               { id: "coldchain", label: "Cold Chain & Pharma" },
               { id: "hazardous", label: "Hazardous & Chemicals" },
@@ -740,6 +784,15 @@ export default function IndustriesPage() {
                 </tr>
               </thead>
               <tbody className="divide-y divide-white/8 text-slate-300">
+                <tr className="hover:bg-white/5 transition-colors">
+                  <td className="p-4 font-bold text-white">MHE Monitoring for Warehouses</td>
+                  <td className="p-4">Work hours, idle hours &amp; unsafe forklift usage</td>
+                  <td className="p-4">
+                    <Link href="/industries/mhe-monitoring-warehouses#vtx11d-hardware" className="text-primary font-bold hover:underline">VTX11d (Wired)</Link>
+                  </td>
+                  <td className="p-4">Work/Idle Runtime, Sudden Braking &amp; Acceleration</td>
+                  <td className="p-4">Battery &amp; Diesel MHE Ready</td>
+                </tr>
                 <tr className="hover:bg-white/5 transition-colors">
                   <td className="p-4 font-bold text-white">Construction &amp; Infrastructure</td>
                   <td className="p-4">Engine runtime &amp; equipment rental tracking</td>

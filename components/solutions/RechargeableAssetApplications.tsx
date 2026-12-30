@@ -84,12 +84,13 @@ const applications: ApplicationItem[] = [
     badge: "Equipment Rental & Leasing",
     title: "Asset Rentals & Leasing",
     description:
-      "Perfect for companies dealing with rented items like kiosks, containers, or field-deployed equipment. With its long battery life and cloud-based access, it ensures you know where every rented unit is — and how it’s being used — without user intervention.",
-    image: "/solution/image6.png",
+      "Perfect for companies dealing with rented items like kiosks, containers, field-deployed equipment, and MHE equipment including diesel / battery operated forklifts. With its long battery life and cloud-based access, it ensures you know where every rented unit is — and how it’s being used — without user intervention.",
+    image: "/solution/asset-rentals-forklift.png",
     bullets: [
       "Automated field inventory for rented kiosks & containers",
       "Multi-month battery endurance for extended customer lease cycles",
       "Zero-touch remote tracking with instant cloud visibility",
+      "Monitor accurate work hours with idling",
     ],
   },
   {

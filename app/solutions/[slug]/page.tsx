@@ -1354,6 +1354,41 @@ export default function SolutionDetail({
                 </div>
               )}
 
+              {/* Forklift & Warehouse MHE Use Case Feature Section */}
+              {(params.slug === "work-hour-monitor" || params.slug === "work-hour-meter") && (
+                <div className="pt-10 border-t border-slate-200">
+                  <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10 items-center">
+
+                    {/* Left: Text */}
+                    <div className="text-center space-y-5">
+                      <h3 className="text-secondary font-extrabold uppercase tracking-widest text-base sm:text-lg">
+                        FORKLIFT &amp; WAREHOUSE MHE<br />USE CASE
+                      </h3>
+
+                      <h4 className="text-xl sm:text-2xl font-bold text-slate-900 leading-snug">
+                        Monitor Forklift Work Hours &amp; Idle Time. Detect Unsafe Usage. Maximize Warehouse MHE Productivity.
+                      </h4>
+
+                      <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                        Battery and diesel forklifts operating across <strong className="text-slate-900 font-semibold">warehouses, distribution centers, and industrial floors</strong> require accurate runtime visibility and operator safety oversight. Sensel Telematics’ <strong className="text-slate-900 font-semibold">Work Hour Monitor &amp; VTX11d Wired Solution</strong> accurately captures <strong className="text-slate-900 font-semibold">active work hours, idle hours, and unsafe usage (sudden braking &amp; harsh acceleration)</strong> to improve fleet utilization and floor safety.
+                      </p>
+                    </div>
+
+                    {/* Right: Forklift Image */}
+                    <div className="relative aspect-[4/3] w-full max-w-sm sm:max-w-md md:max-w-none mx-auto rounded-2xl overflow-hidden shadow-xl border border-slate-200/80 bg-slate-100">
+                      <Image
+                        src="/industries/mhe/warehouse-forklift-rack.jpg"
+                        alt="Sensel Work Hour Monitor Forklift and Warehouse MHE Use Case"
+                        fill
+                        className="object-cover object-center"
+                        sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 550px"
+                      />
+                    </div>
+
+                  </div>
+                </div>
+              )}
+
               {/* Construction Site Efficiency Feature Section */}
               {(params.slug === "work-hour-monitor" || params.slug === "work-hour-meter") && (
                 <div className="pt-12 sm:pt-14 border-t border-slate-200">
